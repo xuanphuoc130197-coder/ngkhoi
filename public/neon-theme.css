@@ -391,3 +391,81 @@
 [data-theme="dark"] #homeFeaturedGrid.products-grid:active > .product-card {
   animation-play-state: paused !important;
 }
+
+/* --------------------------------------------------------------------------
+   6. THANH TRÊN CÙNG & THANH THÔNG BÁO CHẠY NGANG 1 DÒNG NHẤP NHÁY NEON
+   -------------------------------------------------------------------------- */
+@keyframes neonNoticeMarquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-100%, 0, 0);
+  }
+}
+
+.neon-marquee-bar {
+  white-space: nowrap !important;
+  overflow: hidden !important;
+}
+
+.neon-marquee-track {
+  display: inline-flex !important;
+  flex-wrap: nowrap !important;
+  white-space: nowrap !important;
+  width: max-content !important;
+  animation: neonMarqueeScroll 20s linear infinite !important;
+}
+
+#shopNoticeBox.shop-notice-banner {
+  overflow: hidden !important;
+  background: linear-gradient(90deg, #070b1e 0%, #140a2e 50%, #070b1e 100%) !important;
+  border-bottom: 1px solid rgba(0, 245, 255, 0.3) !important;
+  box-shadow: 0 2px 16px rgba(0, 245, 255, 0.14) !important;
+}
+
+#shopNoticeBox .notice-inner-bar {
+  display: flex !important;
+  align-items: center !important;
+  flex-wrap: nowrap !important;
+  gap: 10px !important;
+  padding: 8px 12px !important;
+  overflow: hidden !important;
+}
+
+#shopNoticeBox .notice-live-badge {
+  flex: 0 0 auto !important;
+  white-space: nowrap !important;
+  background: linear-gradient(90deg, #00f5ff, #a855f7, #ff00e5, #00f5ff) !important;
+  background-size: 250% 100% !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(0, 245, 255, 0.6) !important;
+  font-weight: 800 !important;
+  animation: neonSlideX 4s linear infinite, neonPulseGlow 2s ease-in-out infinite !important;
+}
+
+#shopNoticeBox .notice-ticker-viewport {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  overflow: hidden !important;
+  white-space: nowrap !important;
+  position: relative !important;
+}
+
+#shopNoticeBox .notice-ticker-track {
+  display: inline-flex !important;
+  flex-wrap: nowrap !important;
+  white-space: nowrap !important;
+  width: max-content !important;
+  padding-left: 100% !important;
+  animation: neonNoticeMarquee 16s linear infinite !important;
+  will-change: transform;
+}
+
+#shopNoticeBox .rainbow-marquee-text {
+  display: inline-block !important;
+  white-space: nowrap !important;
+  font-weight: 800 !important;
+  color: #00f5ff !important;
+  animation: neonBlink 2.8s infinite !important;
+}
