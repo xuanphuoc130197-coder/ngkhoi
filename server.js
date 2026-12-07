@@ -985,6 +985,15 @@ async function handleApi(req, res, pathname, urlObj) {
       }
     }
 
+    if (pathname === '/api/admin/ai-services/products') {
+      if (method === 'GET') return sendJson(res, 200, SEEDS.aiProducts);
+      if (method === 'PUT' || method === 'POST') {
+        const b = await readBody(req);
+        if (b && Array.isArray(b.products)) SEEDS.aiProducts = b;
+        return sendJson(res, 200, { ok: true, count: (SEEDS.aiProducts.products || []).length });
+      }
+    }
+
     if (pathname === '/api/admin/settings' || pathname === '/api/admin/branding-settings' || pathname === '/api/admin/bank-settings') {
       if (method === 'GET') return sendJson(res, 200, db.config);
       if (method === 'PUT' || method === 'POST') {
