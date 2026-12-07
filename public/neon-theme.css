@@ -353,3 +353,41 @@
 .topbar-brand-wrap .brand:hover {
   animation-play-state: paused !important;
 }
+
+/* --------------------------------------------------------------------------
+   5. HÀNG SẢN PHẨM TRƯỢT NGANG TỰ ĐỘNG CHẠY QUA CHẠY LẠI (AUTO SLIDE)
+   -------------------------------------------------------------------------- */
+@keyframes neonRowAutoGlide {
+  0% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(-220px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+[data-theme="dark"] #homeFeaturedGrid.products-grid {
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  overflow-x: auto !important;
+  gap: 18px !important;
+  padding: 8px 4px 16px !important;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: #00f5ff rgba(15, 23, 42, 0.5);
+}
+
+[data-theme="dark"] #homeFeaturedGrid.products-grid > .product-card {
+  flex: 0 0 290px !important;
+  animation: neonRowAutoGlide 9s ease-in-out infinite !important;
+  will-change: transform;
+}
+
+[data-theme="dark"] #homeFeaturedGrid.products-grid:hover > .product-card,
+[data-theme="dark"] #homeFeaturedGrid.products-grid:active > .product-card {
+  animation-play-state: paused !important;
+}
