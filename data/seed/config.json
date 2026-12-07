@@ -1,0 +1,130 @@
+{
+  "shopName": "NGKHOI Shop",
+  "shopLogo": "",
+  "shopFavicon": "/assets/brand/favicon-new.svg",
+  "shopBanner": "",
+  "shopTitle": "Công Nghệ Số & Dịch Vụ MMO Tự Động Hóa 24/7.",
+  "shopDescription": "Trung tâm tích hợp dịch vụ Buff tương tác MXH đa kênh, cấp SIM nhận mã OTP Zalo tức thì, kho Source Code Bot Zalo, Proxy sạch và Tool MMO. Bàn giao tự động, hoàn tiền 100% nếu có lỗi.",
+  "shopNotice": "NGKHOI SHOP (NKHOI.IO.VN) PHỤC VỤ QUÝ KHÁCH • HỆ THỐNG GIAO DỊCH TỰ ĐỘNG 24/7 • BẢO HÀNH 1 ĐỔI 1 NHANH CHÓNG",
+  "shopNoticeStyle": "fire",
+  "googleClientId": "",
+  "isChildPanel": false,
+  "telegramReward": {
+    "enabled": true,
+    "percent": 5,
+    "botUsername": "nkhoi_shop_bot"
+  },
+  "livechat": {
+    "provider": "crisp",
+    "crispWebsiteId": "",
+    "tawkPropertyId": "",
+    "tawkWidgetId": "default"
+  },
+  "bank": {
+    "id": "ICB",
+    "name": "VietinBank",
+    "account": "106887037491",
+    "accountName": "NGUYEN XUAN TRUONG",
+    "prefix": "napnkhoi"
+  },
+  "contact": {
+    "zalo": "0900000000",
+    "zaloUrl": "https://zalo.me/0900000000",
+    "telegram": "@nkhoi_support",
+    "telegramUrl": "https://t.me/nkhoi_support",
+    "sms": "0900000000"
+  },
+  "membershipRanks": [
+    {
+      "id": "vip1",
+      "name": "Hạng VIP 1",
+      "minAccumulated": 0,
+      "maxAccumulated": 500000,
+      "percent": 0,
+      "rangeText": "Nạp tích lũy 0đ – 500.000đ",
+      "desc": "Thành viên mới (0% ưu đãi)"
+    },
+    {
+      "id": "vip2",
+      "name": "Hạng VIP 2",
+      "minAccumulated": 500000,
+      "maxAccumulated": 1000000,
+      "percent": 0.5,
+      "rangeText": "Nạp tích lũy 500.000đ – 1.000.000đ",
+      "desc": "Ưu đãi khi nạp tiếp là 0.5%"
+    },
+    {
+      "id": "vip3",
+      "name": "Hạng VIP 3",
+      "minAccumulated": 1000000,
+      "maxAccumulated": 1500000,
+      "percent": 1,
+      "rangeText": "Nạp tích lũy 1.000.000đ – 1.500.000đ",
+      "desc": "Ưu đãi khi nạp tiếp là 1%"
+    },
+    {
+      "id": "vip4",
+      "name": "Hạng VIP 4",
+      "minAccumulated": 1500000,
+      "maxAccumulated": 2000000,
+      "percent": 1.5,
+      "rangeText": "Nạp tích lũy 1.500.000đ – 2.000.000đ",
+      "desc": "Ưu đãi khi nạp tiếp là 1.5%"
+    },
+    {
+      "id": "vip5",
+      "name": "Hạng VIP 5",
+      "minAccumulated": 2000000,
+      "maxAccumulated": 2500000,
+      "percent": 2,
+      "rangeText": "Nạp tích lũy 2.000.000đ – 2.500.000đ",
+      "desc": "Ưu đãi khi nạp tiếp là 2%"
+    },
+    {
+      "id": "vip6",
+      "name": "Hạng VIP 6",
+      "minAccumulated": 2500000,
+      "maxAccumulated": 3000000,
+      "percent": 2.5,
+      "rangeText": "Nạp tích lũy 2.500.000đ – 3.000.000đ",
+      "desc": "Ưu đãi khi nạp tiếp là 2.5%"
+    },
+    {
+      "id": "vip7",
+      "name": "Hạng VIP 7",
+      "minAccumulated": 3000000,
+      "maxAccumulated": 3800000,
+      "percent": 3,
+      "rangeText": "Nạp tích lũy 3.000.000đ – 3.800.000đ",
+      "desc": "Ưu đãi khi nạp tiếp là 3%"
+    },
+    {
+      "id": "vip8",
+      "name": "Hạng VIP 8",
+      "minAccumulated": 3800000,
+      "maxAccumulated": 4500000,
+      "percent": 3.5,
+      "rangeText": "Nạp tích lũy 3.800.000đ – 4.500.000đ",
+      "desc": "Ưu đãi khi nạp tiếp là 3.5%"
+    },
+    {
+      "id": "vip9",
+      "name": "Hạng VIP 9",
+      "minAccumulated": 4500000,
+      "maxAccumulated": 5000000,
+      "percent": 4,
+      "rangeText": "Nạp tích lũy 4.500.000đ – 5.000.000đ",
+      "desc": "Ưu đãi khi nạp tiếp là 4%"
+    },
+    {
+      "id": "prime",
+      "name": "Hạng VIP Prime",
+      "minAccumulated": 5000000,
+      "maxAccumulated": null,
+      "percent": 4.5,
+      "isVip": true,
+      "rangeText": "Nạp tích lũy từ 5.000.000đ trở lên",
+      "desc": "Ưu đãi cao nhất +4.5% và hỗ trợ 1-1 đặc quyền"
+    }
+  ]
+}

@@ -1,0 +1,328 @@
+/* ==========================================================================
+   NKHOI SHOP — DESIGN SYSTEM TOKENS (tokens.css)
+   Theme: MODERN LIGHT PREMIUM E-COMMERCE (Stripe / Shopify / Apple Store)
+   Design System Standards: .opencode/skills/ (color-typography, premium-frontend-design)
+   ========================================================================== */
+
+:root {
+  /* ------------------------------------------------------------------------
+     1. TYPOGRAPHY (Inter & Manrope & JetBrains Mono)
+     ------------------------------------------------------------------------ */
+  --font-heading: 'Manrope', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --text-2xs: 11px;
+  --text-xs: 12px;
+  --text-sm: 13.5px;
+  --text-base: 14.5px;
+  --text-md: 15.5px;
+  --text-lg: 17.5px;
+  --text-xl: 20px;
+  --text-2xl: 24px;
+  --text-3xl: 30px;
+  --text-4xl: 38px;
+
+  /* Line Heights */
+  --leading-tight: 1.25;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.65;
+
+  /* Spacing Scale (4px base) */
+  --space-0: 0px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Radius Scale */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-2xl: 24px;
+  --radius-full: 9999px;
+
+  /* Motion & Transitions (motion-design standard: subtle, smooth) */
+  --dur-fast: 150ms;
+  --dur-base: 220ms;
+  --dur-slow: 350ms;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --transition: 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-smooth: 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Layout Constants */
+  --topbar-height: 64px;
+  --bottom-nav-height: 58px;
+  --sidebar-width: 260px;
+  --sidebar-collapsed-width: 72px;
+  --max-content-width: 1240px;
+
+  /* ------------------------------------------------------------------------
+     2. BRAND COLOR PALETTE: ROYAL BLUE & PREMIUM ACCENTS
+     ------------------------------------------------------------------------ */
+  --primary: #2563eb;           /* Royal Blue 600 */
+  --primary-hover: #1d4ed8;     /* Royal Blue 700 */
+  --primary-active: #1e40af;    /* Royal Blue 800 */
+  --primary-light: #eff6ff;     /* Blue 50 */
+  --primary-border: #bfdbfe;    /* Blue 200 */
+  --primary-gradient: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  --primary-glow: rgba(37, 99, 235, 0.18);
+
+  --blue: #2563eb;
+  --blue-hover: #1d4ed8;
+  --cyan: #0284c7;
+  --cyan-hover: #0369a1;
+  --cyan-bg: #f0f9ff;
+  --cyan-border: #bae6fd;
+
+  /* Semantic State Colors */
+  --green: #059669;             /* Emerald 600 (Price & In-stock) */
+  --green-hover: #047857;
+  --green-bg: #ecfdf5;          /* Emerald 50 */
+  --green-border: #a7f3d0;      /* Emerald 200 */
+
+  --amber: #d97706;             /* Amber 600 */
+  --amber-hover: #b45309;
+  --amber-bg: #fffbeb;          /* Amber 50 */
+  --amber-border: #fde68a;
+
+  --red: #dc2626;               /* Red 600 */
+  --red-hover: #b91c1c;
+  --red-bg: #fef2f2;            /* Red 50 */
+  --red-border: #fecaca;
+
+  --purple: #7c3aed;            /* Purple 600 */
+  --purple-hover: #6d28d9;
+  --purple-light: #f5f3ff;      /* Purple 50 */
+  --purple-border: #ddd6fe;
+
+  /* ------------------------------------------------------------------------
+     3. LIGHT THEME SURFACES & BORDERS (Modern Light Premium)
+     ------------------------------------------------------------------------ */
+  --bg: #f8fafc;                /* Slate 50 canvas */
+  --bg-subtle: #f1f5f9;         /* Slate 100 secondary */
+  --bg-pure: #ffffff;           /* Pure white */
+  --panel: #ffffff;             /* Pure white card */
+  --panel-card: #ffffff;        /* Pure white product card */
+  --panel-hover: #f8fafc;       /* Subtle hover tint */
+  --panel-active: #f1f5f9;
+
+  --border: #e2e8f0;            /* Slate 200 hairline border */
+  --border-solid: #cbd5e1;      /* Slate 300 strong border */
+  --border-focus: #2563eb;      /* Royal blue focus ring */
+  --border-bright: #e2e8f0;
+
+  --text: #0f172a;              /* Slate 900 high contrast ink */
+  --text-muted: #475569;        /* Slate 600 clear readability */
+  --text-dim: #94a3b8;          /* Slate 400 helper/hint */
+  --text-inverse: #ffffff;
+
+  /* Shadows (Stripe / Apple Soft Multi-Layered Shadows) */
+  --shadow-xs: 0 1px 2px 0 rgba(0, 0, 0, 0.04);
+  --shadow-sm: 0 1px 3px 0 rgba(15, 23, 42, 0.06), 0 1px 2px -1px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 4px 6px -1px rgba(15, 23, 42, 0.07), 0 2px 4px -2px rgba(15, 23, 42, 0.05);
+  --shadow-lg: 0 10px 15px -3px rgba(15, 23, 42, 0.08), 0 4px 6px -4px rgba(15, 23, 42, 0.04);
+  --shadow-card: 0 1px 3px rgba(15, 23, 42, 0.05), 0 10px 25px -5px rgba(15, 23, 42, 0.04);
+  --shadow-card-hover: 0 20px 30px -10px rgba(15, 23, 42, 0.08), 0 8px 12px -4px rgba(15, 23, 42, 0.03);
+  --shadow-glow: 0 4px 14px rgba(37, 99, 235, 0.25);
+  --shadow-glow-cyan: 0 4px 14px rgba(2, 132, 199, 0.2);
+
+  /* Glassmorphism Surface (Light Frosted Glass) */
+  --glass-bg: rgba(255, 255, 255, 0.92);
+  --glass-border: rgba(226, 232, 240, 0.85);
+  --glass-blur: blur(16px);
+
+  /* Policy Sync Variables */
+  --policy-bg: var(--bg);
+  --policy-panel: var(--panel);
+  --policy-panel-card: var(--panel-card);
+  --policy-line: var(--border);
+  --policy-line-bright: var(--border-solid);
+  --policy-text: var(--text);
+  --policy-text-muted: var(--text-muted);
+  --policy-cyan: var(--cyan);
+  --policy-blue: var(--primary);
+  --policy-purple: var(--purple);
+  --policy-green: var(--green);
+  --policy-amber: var(--amber);
+  --policy-rose: var(--red);
+}
+
+/* --------------------------------------------------------------------------
+   4. LIGHT THEME (DEFAULT FOR DIGITAL MARKETPLACE)
+   -------------------------------------------------------------------------- */
+:root, [data-theme="light"] {
+  --bg: #f8fafc;
+  --bg-subtle: #f1f5f9;
+  --bg-pure: #ffffff;
+  --panel: #ffffff;
+  --panel-card: #ffffff;
+  --panel-hover: #f8fafc;
+  --panel-active: #f1f5f9;
+  --border: #e2e8f0;
+  --border-solid: #cbd5e1;
+  --border-focus: #2563eb;
+  --border-bright: #e2e8f0;
+  --text: #0f172a;
+  --text-muted: #475569;
+  --text-dim: #94a3b8;
+  --text-inverse: #ffffff;
+  --glass-bg: rgba(255, 255, 255, 0.92);
+  --glass-border: rgba(226, 232, 240, 0.85);
+
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+  --primary-light: #eff6ff;
+  --primary-border: #bfdbfe;
+  --primary-gradient: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  --primary-glow: rgba(37, 99, 235, 0.18);
+
+  --cyan: #0284c7;
+  --cyan-hover: #0369a1;
+  --cyan-bg: #f0f9ff;
+  --cyan-border: #bae6fd;
+
+  --green: #059669;
+  --green-hover: #047857;
+  --green-bg: #ecfdf5;
+  --green-border: #a7f3d0;
+
+  --amber: #d97706;
+  --amber-hover: #b45309;
+  --amber-bg: #fffbeb;
+  --amber-border: #fde68a;
+
+  --purple: #7c3aed;
+  --purple-hover: #6d28d9;
+  --purple-light: #f5f3ff;
+  --purple-border: #ddd6fe;
+
+  --red: #dc2626;
+  --red-hover: #b91c1c;
+  --red-bg: #fef2f2;
+  --red-border: #fecaca;
+}
+
+/* --------------------------------------------------------------------------
+   5. CYBER LUXURY OBSIDIAN DARK THEME
+   -------------------------------------------------------------------------- */
+[data-theme="dark"] {
+  --bg: #070b14;
+  --bg-subtle: #0d1527;
+  --bg-pure: #030712;
+  --panel: #0d1629;
+  --panel-card: #0f1c34;
+  --panel-hover: #152442;
+  --panel-active: #1a2d52;
+  --border: rgba(255, 255, 255, 0.08);
+  --border-solid: rgba(255, 255, 255, 0.14);
+  --border-focus: #38bdf8;
+  --border-bright: rgba(56, 189, 248, 0.35);
+  --text: #f8fafc;
+  --text-muted: #94a3b8;
+  --text-dim: #64748b;
+  --text-inverse: #070b14;
+  --glass-bg: rgba(7, 11, 20, 0.85);
+  --glass-border: rgba(255, 255, 255, 0.09);
+
+  /* Primary Brand Overrides for Dark Mode */
+  --primary: #38bdf8;
+  --primary-hover: #0284c7;
+  --primary-light: rgba(56, 189, 248, 0.12);
+  --primary-border: rgba(56, 189, 248, 0.3);
+  --primary-gradient: linear-gradient(135deg, #0284c7 0%, #2563eb 100%);
+  --primary-glow: rgba(56, 189, 248, 0.25);
+
+  --cyan: #38bdf8;
+  --cyan-hover: #0284c7;
+  --cyan-bg: rgba(56, 189, 248, 0.12);
+  --cyan-border: rgba(56, 189, 248, 0.3);
+
+  --green: #10b981;
+  --green-hover: #059669;
+  --green-bg: rgba(16, 185, 129, 0.12);
+  --green-border: rgba(16, 185, 129, 0.3);
+
+  --amber: #f59e0b;
+  --amber-hover: #d97706;
+  --amber-bg: rgba(245, 158, 11, 0.12);
+  --amber-border: rgba(245, 158, 11, 0.3);
+
+  --purple: #c084fc;
+  --purple-hover: #a855f7;
+  --purple-light: rgba(192, 132, 252, 0.12);
+  --purple-border: rgba(192, 132, 252, 0.3);
+
+  --red: #ef4444;
+  --red-hover: #dc2626;
+  --red-bg: rgba(239, 68, 68, 0.12);
+  --red-border: rgba(239, 68, 68, 0.3);
+}
+
+/* --------------------------------------------------------------------------
+   5. ACCESSIBILITY: PREFERS REDUCED MOTION (WCAG AA Compliance)
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ==========================================================================
+   GLOBAL BRAND LOGO VECTOR TYPOGRAPHY & CONTRAST SYNC
+   ========================================================================== */
+.brand-logo-img {
+  display: block;
+  height: 38px;
+  width: auto;
+  max-width: 170px;
+  transition: transform 0.2s ease;
+}
+
+.logo-trnn-text {
+  fill: #ffffff !important;
+  font-weight: 900 !important;
+}
+html[data-theme="dark"] .logo-trnn-text,
+body[data-theme="dark"] .logo-trnn-text {
+  fill: #ffffff !important;
+}
+html[data-theme="light"] .logo-trnn-text,
+body[data-theme="light"] .logo-trnn-text {
+  fill: #0f172a !important;
+}
+
+.logo-kaz-text {
+  fill: #38bdf8 !important;
+  font-weight: 900 !important;
+}
+html[data-theme="dark"] .logo-kaz-text,
+body[data-theme="dark"] .logo-kaz-text {
+  fill: #38bdf8 !important;
+}
+html[data-theme="light"] .logo-kaz-text,
+body[data-theme="light"] .logo-kaz-text {
+  fill: #0284c7 !important;
+}
+
+.logo-sub-text {
+  fill: #94a3b8 !important;
+  font-weight: 700 !important;
+}
+html[data-theme="light"] .logo-sub-text,
+body[data-theme="light"] .logo-sub-text {
+  fill: #64748b !important;
+}

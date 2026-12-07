@@ -1,0 +1,12 @@
+{
+  "name": "nkhoi-shop",
+  "version": "1.0.0",
+  "description": "NKhoi Shop (nkhoi.io.vn) - Hệ Thống Dịch Vụ Số & Tự Động Hóa MMO 24/7",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

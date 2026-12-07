@@ -1,0 +1,50 @@
+{
+  "success": true,
+  "monthlyPrice": 63000,
+  "motherDomain": "nkhoi.io.vn",
+  "serverIp": "36.50.135.138",
+  "nameservers": [
+    "carter.ns.cloudflare.com",
+    "ophelia.ns.cloudflare.com"
+  ],
+  "plans": [
+    {
+      "months": 1,
+      "originalPrice": 88000,
+      "price": 63000,
+      "label": "1 Tháng",
+      "discountText": "Tiết kiệm 29% (50.000đ)"
+    },
+    {
+      "months": 3,
+      "originalPrice": 263000,
+      "price": 188000,
+      "label": "3 Tháng",
+      "discountText": "Tiết kiệm 29% (150.000đ)"
+    },
+    {
+      "months": 6,
+      "originalPrice": 425000,
+      "price": 313000,
+      "label": "6 Tháng",
+      "discountText": "Tiết kiệm 26% (250.000đ)"
+    },
+    {
+      "months": 12,
+      "originalPrice": 1050000,
+      "price": 625000,
+      "label": "1 Năm (12 Tháng)",
+      "discountText": "Tiết kiệm 40% (500.000đ)"
+    }
+  ],
+  "dnsInstructions": {
+    "nameservers": [
+      "carter.ns.cloudflare.com",
+      "ophelia.ns.cloudflare.com"
+    ],
+    "ns1": "carter.ns.cloudflare.com",
+    "ns2": "ophelia.ns.cloudflare.com",
+    "cname": "nkhoi.io.vn",
+    "aRecord": "36.50.135.138"
+  }
+}

@@ -1,0 +1,2861 @@
+<!doctype html>
+<html lang="vi" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f8fafc">
+<title>NGKHOI Shop - Hệ Thống Dịch Vụ Số &amp; Tự Động Hóa MMO 24/7</title>
+<meta name="description" content="Hệ Thống Dịch Vụ Số &amp; Tự Động Hóa MMO. Buff tương tác MXH, thuê số nhận OTP Zalo, bot tự động, Proxy sạch IPv4/4G và tài khoản AI bản quyền tại NKhoi Shop.">
+<link rel="canonical" href="https://nkhoi.io.vn/">
+<link rel="icon" type="image/svg+xml" href="/assets/brand/favicon-new.svg">
+<link rel="icon" type="image/x-icon" href="/assets/brand/favicon-new.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/brand/favicon-new.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/brand/favicon-new.svg">
+
+<!-- OpenGraph cho Zalo, Facebook, Telegram -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NKhoi Shop">
+<meta property="og:url" content="https://nkhoi.io.vn/">
+<meta property="og:title" content="NKhoi Shop - Hệ Thống Dịch Vụ Số &amp; Tự Động Hóa MMO 24/7">
+<meta property="og:description" content="Hệ Thống Dịch Vụ Số &amp; Tự Động Hóa MMO. Buff tương tác MXH, thuê số nhận OTP Zalo, bot tự động, Proxy sạch IPv4/4G và tài khoản AI bản quyền tại NKhoi Shop.">
+<meta property="og:image" content="https://nkhoi.io.vn/og-image.png">
+<meta property="og:image:secure_url" content="https://nkhoi.io.vn/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://nkhoi.io.vn/">
+<meta name="twitter:title" content="NKhoi Shop - Hệ Thống Dịch Vụ Số &amp; Tự Động Hóa MMO 24/7">
+<meta name="twitter:description" content="Hệ Thống Dịch Vụ Số &amp; Tự Động Hóa MMO. Buff tương tác MXH, thuê số nhận OTP Zalo, bot tự động, Proxy sạch IPv4/4G và tài khoản AI bản quyền tại NKhoi Shop.">
+<meta name="twitter:image" content="https://nkhoi.io.vn/og-image.png">
+
+<!-- Google Fonts Preconnect & Async Load for High Performance -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "NKhoi Shop",
+  "url": "https://nkhoi.io.vn/",
+  "description": "Hệ Thống Dịch Vụ Số & Tự Động Hóa MMO. Buff tương tác MXH, thuê số nhận OTP Zalo, bot tự động, Proxy sạch IPv4/4G và tài khoản AI bản quyền tại NKhoi Shop.",
+  "image": "https://nkhoi.io.vn/og-image.png",
+  "publisher": {
+    "@type": "Organization",
+    "name": "NKhoi Shop",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://nkhoi.io.vn/favicon.png"
+    }
+  }
+}
+</script>
+<link rel="stylesheet" href="/tokens.css?v=20261116-smooth-v42">
+<link rel="stylesheet" href="/style.css?v=20261201-v6">
+<link rel="stylesheet" href="/admin.css?v=20261201-v4">
+<style id="dynamicDockCriticalCss">
+.dynamic-island-dock {
+  position: fixed !important;
+  bottom: calc(14px + env(safe-area-inset-bottom, 0px)) !important;
+  left: 50% !important;
+  transform: translate3d(-50%, 0, 0) !important;
+  z-index: 10050 !important;
+  pointer-events: none !important;
+  user-select: none !important;
+  -webkit-user-select: none !important;
+  -webkit-tap-highlight-color: transparent !important;
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+body.modal-open .dynamic-island-dock,
+body.app-screen-active .dynamic-island-dock {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  z-index: 10050 !important;
+}
+
+@media (min-width: 961px) {
+  #dynamicIslandDock,
+  .dynamic-island-dock,
+  body.modal-open .dynamic-island-dock,
+  body.app-screen-active .dynamic-island-dock,
+  #dockMorePopover,
+  #dockMoreOverlay {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+  }
+}
+
+.dock-capsule {
+  pointer-events: auto !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 6px !important;
+  padding: 6px 12px !important;
+  background: rgba(13, 18, 32, 0.92) !important;
+  backdrop-filter: blur(24px) saturate(190%) !important;
+  -webkit-backdrop-filter: blur(24px) saturate(190%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  border-radius: 9999px !important;
+  box-shadow: 0 16px 36px -4px rgba(0, 0, 0, 0.7), 0 4px 16px rgba(15, 23, 42, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.2) !important;
+  max-width: calc(100vw - 20px) !important;
+  overflow: visible !important;
+}
+
+.dock-item {
+  position: relative !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  cursor: pointer !important;
+  padding: 6px 14px !important;
+  border-radius: 9999px !important;
+  color: #94a3b8 !important;
+  text-decoration: none !important;
+  transition: all 0.2s ease !important;
+  -webkit-tap-highlight-color: transparent !important;
+}
+
+.dock-item:hover {
+  color: #f8fafc !important;
+  background: rgba(255, 255, 255, 0.08) !important;
+}
+
+.dock-item.is-active {
+  color: #ffffff !important;
+  background: linear-gradient(135deg, rgba(56, 189, 248, 0.38) 0%, rgba(37, 99, 235, 0.28) 50%, rgba(14, 165, 233, 0.42) 100%) !important;
+  border-radius: 9999px !important;
+  box-shadow: inset 0 1.5px 1.5px 0 rgba(255, 255, 255, 0.55),
+              inset 0 -1.5px 2px 0 rgba(0, 0, 0, 0.35),
+              0 4px 18px -2px rgba(56, 189, 248, 0.5),
+              0 0 20px 1px rgba(56, 189, 248, 0.25) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  animation: liquidBreath 3.2s infinite ease-in-out !important;
+}
+
+.dock-item.is-active::before {
+  content: '' !important;
+  position: absolute !important;
+  top: 1px !important;
+  left: 2px !important;
+  right: 2px !important;
+  height: 48% !important;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.45) 0%, rgba(255, 255, 255, 0.05) 80%, transparent 100%) !important;
+  border-radius: 9999px 9999px 40% 40% !important;
+  pointer-events: none !important;
+  z-index: 1 !important;
+}
+
+.dock-item.is-active::after {
+  content: '' !important;
+  position: absolute !important;
+  top: -30% !important;
+  left: -70% !important;
+  width: 50% !important;
+  height: 160% !important;
+  background: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.5) 50%, transparent 100%) !important;
+  transform: skewX(-25deg) !important;
+  pointer-events: none !important;
+  z-index: 2 !important;
+  animation: liquidSheen 4.5s infinite cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.dock-icon-wrap {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 24px !important;
+  height: 24px !important;
+}
+
+.dock-icon-wrap svg {
+  width: 20px !important;
+  height: 20px !important;
+  stroke: currentColor !important;
+  stroke-width: 2.2 !important;
+}
+
+.dock-item.is-active .dock-icon-wrap svg {
+  stroke: #38bdf8 !important;
+  filter: drop-shadow(0 0 6px rgba(56, 189, 248, 0.6)) !important;
+}
+
+.dock-label {
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  line-height: 1.15 !important;
+  margin-top: 3px !important;
+  white-space: nowrap !important;
+  letter-spacing: -0.2px !important;
+  color: inherit !important;
+}
+
+.dock-hero-item {
+  position: relative !important;
+  padding: 4px 12px !important;
+  overflow: visible !important;
+}
+
+.dock-hero-inner {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 36px !important;
+  height: 36px !important;
+  border-radius: 50% !important;
+  background: linear-gradient(135deg, #0284c7 0%, #2563eb 50%, #7c3aed 100%) !important;
+  border: 1.5px solid rgba(255, 255, 255, 0.5) !important;
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.55), 0 0 16px rgba(56, 189, 248, 0.4), inset 0 1px 1px rgba(255, 255, 255, 0.4) !important;
+  color: #ffffff !important;
+}
+
+.dock-hero-inner svg {
+  width: 19px !important;
+  height: 19px !important;
+  stroke: #ffffff !important;
+  stroke-width: 2.4 !important;
+}
+
+.dock-hero-glow {
+  position: absolute !important;
+  top: 4px !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  width: 44px !important;
+  height: 44px !important;
+  border-radius: 50% !important;
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.45) 0%, transparent 70%) !important;
+  pointer-events: none !important;
+}
+
+.dock-hero-label {
+  color: #38bdf8 !important;
+  font-weight: 700 !important;
+  text-shadow: 0 0 8px rgba(56, 189, 248, 0.5) !important;
+  margin-top: 2px !important;
+}
+
+@media (max-width: 480px) {
+  .dynamic-island-dock {
+    bottom: calc(10px + env(safe-area-inset-bottom, 0px)) !important;
+  }
+  .dock-capsule {
+    padding: 5px 8px !important;
+    gap: 2px !important;
+  }
+  .dock-item {
+    padding: 4px 8px !important;
+  }
+  .dock-icon-wrap {
+    width: 22px !important;
+    height: 22px !important;
+  }
+  .dock-icon-wrap svg {
+    width: 18px !important;
+    height: 18px !important;
+  }
+  .dock-label {
+    font-size: 10px !important;
+  }
+  .dock-hero-item {
+    padding: 3px 8px !important;
+  }
+  .dock-hero-inner {
+    width: 32px !important;
+    height: 32px !important;
+  }
+}
+
+/* ==========================================================================
+   DOCK MORE POPOVER CRITICAL CSS (NẠP TIỀN, CÀI ĐẶT, ZALO, WEB CON, PROXY)
+   ========================================================================== */
+.dock-more-overlay {
+  position: fixed !important;
+  inset: 0 !important;
+  background: rgba(0, 0, 0, 0.55) !important;
+  backdrop-filter: blur(4px) !important;
+  -webkit-backdrop-filter: blur(4px) !important;
+  z-index: 10045 !important;
+  opacity: 1 !important;
+  transition: opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+.dock-more-overlay.hidden {
+  display: none !important;
+}
+.dock-more-overlay.is-closing {
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+.dock-more-popover {
+  position: absolute !important;
+  bottom: calc(100% + 14px) !important;
+  right: 0 !important;
+  width: 298px !important;
+  max-width: calc(100vw - 24px) !important;
+  background: rgba(13, 18, 32, 0.96) !important;
+  backdrop-filter: blur(28px) saturate(190%) !important;
+  -webkit-backdrop-filter: blur(28px) saturate(190%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 24px 50px -10px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(255, 255, 255, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.2) !important;
+  pointer-events: auto !important;
+  padding: 10px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 6px !important;
+  animation: dmpPopIn 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards !important;
+  transform-origin: bottom right !important;
+  z-index: 10055 !important;
+  box-sizing: border-box !important;
+}
+.dock-more-popover.hidden {
+  display: none !important;
+}
+
+.dock-more-popover.is-closing {
+  animation: dmpPopOut 0.18s cubic-bezier(0.16, 1, 0.3, 1) forwards !important;
+  pointer-events: none !important;
+}
+
+@keyframes dmpPopIn {
+  from { opacity: 0; transform: translateY(14px) scale(0.92); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes dmpPopOut {
+  from { opacity: 1; transform: translateY(0) scale(1); }
+  to { opacity: 0; transform: translateY(14px) scale(0.92); }
+}
+
+.dmp-header {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding: 4px 6px 8px 6px !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+  margin-bottom: 2px !important;
+}
+.dmp-header-title {
+  display: flex !important;
+  align-items: center !important;
+  gap: 7px !important;
+  font-size: 11px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.06em !important;
+  text-transform: uppercase !important;
+  color: #94a3b8 !important;
+}
+.dmp-badge-dot {
+  width: 7px !important;
+  height: 7px !important;
+  border-radius: 50% !important;
+  background: #38bdf8 !important;
+  box-shadow: 0 0 8px #38bdf8 !important;
+  display: inline-block !important;
+}
+.dmp-close-btn {
+  background: rgba(255, 255, 255, 0.06) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 8px !important;
+  color: #94a3b8 !important;
+  cursor: pointer !important;
+  padding: 5px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  line-height: 1 !important;
+}
+.dmp-close-btn:hover {
+  background: rgba(255, 255, 255, 0.14) !important;
+  color: #fff !important;
+}
+.dmp-list {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 4px !important;
+}
+.dmp-item {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  padding: 8px 10px !important;
+  border-radius: 12px !important;
+  background: rgba(255, 255, 255, 0.03) !important;
+  border: 1px solid transparent !important;
+  color: #f1f5f9 !important;
+  cursor: pointer !important;
+  text-align: left !important;
+  transition: all 0.18s ease !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+  text-decoration: none !important;
+  font-family: inherit !important;
+}
+.dmp-item:hover, .dmp-item:focus-visible {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border-color: rgba(255, 255, 255, 0.14) !important;
+  transform: translateX(2px) !important;
+  outline: none !important;
+}
+.dmp-icon-box {
+  width: 32px !important;
+  height: 32px !important;
+  border-radius: 10px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex-shrink: 0 !important;
+}
+.dmp-icon-box svg {
+  width: 16px !important;
+  height: 16px !important;
+}
+.dmp-icon-topup {
+  background: rgba(34, 197, 94, 0.18) !important;
+  color: #4ade80 !important;
+}
+.dmp-icon-settings {
+  background: rgba(148, 163, 184, 0.18) !important;
+  color: #cbd5e1 !important;
+}
+.dmp-icon-zalo {
+  background: rgba(168, 85, 247, 0.2) !important;
+  color: #c084fc !important;
+}
+.dmp-icon-webcon {
+  background: rgba(6, 182, 212, 0.2) !important;
+  color: #38bdf8 !important;
+}
+.dmp-icon-proxy {
+  background: rgba(245, 158, 11, 0.2) !important;
+  color: #fbbf24 !important;
+}
+.dmp-text {
+  flex: 1 !important;
+  min-width: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 1px !important;
+}
+.dmp-title {
+  font-size: 13.5px !important;
+  font-weight: 700 !important;
+  color: #f8fafc !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  line-height: 1.25 !important;
+}
+.dmp-sub {
+  font-size: 11px !important;
+  color: #94a3b8 !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  line-height: 1.25 !important;
+}
+.dmp-tag {
+  font-size: 9.5px !important;
+  font-weight: 800 !important;
+  padding: 1px 6px !important;
+  border-radius: 6px !important;
+  letter-spacing: 0.03em !important;
+  text-transform: uppercase !important;
+}
+.dmp-tag.green { background: rgba(34, 197, 94, 0.25) !important; color: #4ade80 !important; }
+.dmp-tag.slate { background: rgba(148, 163, 184, 0.25) !important; color: #e2e8f0 !important; }
+.dmp-tag.purple { background: rgba(168, 85, 247, 0.25) !important; color: #d8b4fe !important; }
+.dmp-tag.cyan { background: rgba(6, 182, 212, 0.25) !important; color: #67e8f9 !important; }
+.dmp-tag.amber { background: rgba(245, 158, 11, 0.25) !important; color: #fde047 !important; }
+.dmp-arrow {
+  width: 14px !important;
+  height: 14px !important;
+  color: #64748b !important;
+  flex-shrink: 0 !important;
+}
+.dmp-footer {
+  margin-top: 2px !important;
+  padding-top: 6px !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+.dmp-all-btn {
+  width: 100% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  padding: 7px 10px !important;
+  border-radius: 10px !important;
+  background: rgba(255, 255, 255, 0.04) !important;
+  border: 1px dashed rgba(255, 255, 255, 0.16) !important;
+  color: #cbd5e1 !important;
+  font-size: 11.5px !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  transition: all 0.18s ease !important;
+  font-family: inherit !important;
+}
+.dmp-all-btn:hover {
+  background: rgba(255, 255, 255, 0.09) !important;
+  color: #38bdf8 !important;
+  border-color: #38bdf8 !important;
+}
+.dock-item.is-popover-open {
+  color: #38bdf8 !important;
+  background: rgba(56, 189, 248, 0.16) !important;
+}
+
+@media (max-width: 480px) {
+  .dock-more-popover {
+    right: 0 !important;
+    width: min(290px, calc(100vw - 20px)) !important;
+  }
+}
+
+/* ==========================================================================
+   DYNAMIC DOCK ACTIVE ITEM (Hiện icon & tên chức năng khi chọn từ "...")
+   ========================================================================== */
+.dock-dynamic-item {
+  position: relative !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 6px 12px !important;
+  border-radius: 9999px !important;
+  background: rgba(56, 189, 248, 0.16) !important;
+  border: 1px solid rgba(56, 189, 248, 0.4) !important;
+  color: #38bdf8 !important;
+  max-width: 90px !important;
+  overflow: hidden !important;
+  cursor: pointer !important;
+  will-change: transform, opacity, max-width !important;
+  transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  box-shadow: 0 0 14px rgba(56, 189, 248, 0.32), inset 0 0 6px rgba(56, 189, 248, 0.2) !important;
+}
+.dock-dynamic-item.hidden {
+  display: none !important;
+}
+.dock-dynamic-item.is-entering {
+  animation: dockDynamicEnter 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards !important;
+}
+.dock-dynamic-item.is-closing {
+  animation: dockDynamicExit 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards !important;
+  pointer-events: none !important;
+}
+@keyframes dockDynamicEnter {
+  0% { opacity: 0; transform: scale(0.6) translateY(8px); max-width: 0; padding-left: 0; padding-right: 0; }
+  100% { opacity: 1; transform: scale(1) translateY(0); max-width: 90px; }
+}
+@keyframes dockDynamicExit {
+  0% { opacity: 1; transform: scale(1) translateY(0); max-width: 90px; }
+  100% { opacity: 0; transform: scale(0.6) translateY(8px); max-width: 0; padding-left: 0; padding-right: 0; }
+}
+.dock-dynamic-item.is-active .dock-icon-wrap svg {
+  stroke: #38bdf8 !important;
+  filter: drop-shadow(0 0 8px rgba(56, 189, 248, 0.8)) !important;
+  transform: scale(1.08) !important;
+}
+.dock-dynamic-item.is-active .dock-label {
+  color: #38bdf8 !important;
+  font-weight: 800 !important;
+  text-shadow: 0 0 8px rgba(56, 189, 248, 0.6) !important;
+}
+@media (max-width: 640px) {
+  .dock-dynamic-item { padding: 4px 7px !important; max-width: 65px !important; }
+  @keyframes dockDynamicEnter {
+    0% { opacity: 0; transform: scale(0.6) translateY(8px); max-width: 0; padding-left: 0; padding-right: 0; }
+    100% { opacity: 1; transform: scale(1) translateY(0); max-width: 65px; }
+  }
+  @keyframes dockDynamicExit {
+    0% { opacity: 1; transform: scale(1) translateY(0); max-width: 65px; }
+    100% { opacity: 0; transform: scale(0.6) translateY(8px); max-width: 0; padding-left: 0; padding-right: 0; }
+  }
+}
+@keyframes liquidSheen {
+  0% { transform: translateX(-150%) skewX(-25deg); opacity: 0; }
+  15% { opacity: 0.85; }
+  32%, 100% { transform: translateX(360%) skewX(-25deg); opacity: 0; }
+}
+
+@keyframes liquidBreath {
+  0%, 100% {
+    box-shadow: inset 0 1.5px 1.5px 0 rgba(255, 255, 255, 0.55),
+                inset 0 -1.5px 2px 0 rgba(0, 0, 0, 0.35),
+                0 4px 18px -2px rgba(56, 189, 248, 0.5),
+                0 0 20px 1px rgba(56, 189, 248, 0.25) !important;
+  }
+  50% {
+    box-shadow: inset 0 1.8px 2px 0 rgba(255, 255, 255, 0.75),
+                inset 0 -1.5px 2px 0 rgba(0, 0, 0, 0.3),
+                0 6px 24px 0px rgba(56, 189, 248, 0.65),
+                0 0 26px 3px rgba(56, 189, 248, 0.38) !important;
+  }
+}
+</style>
+<script>
+  (function() {
+    try {
+      var savedTheme = localStorage.getItem('nkhoi_theme') || 'light';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+      var metaTheme = document.querySelector('meta[name="theme-color"]');
+      if (metaTheme) metaTheme.setAttribute('content', savedTheme === 'dark' ? '#070b14' : '#f8fafc');
+      var savedLang = localStorage.getItem('nkhoi_lang') || 'vi';
+      document.documentElement.setAttribute('lang', savedLang);
+      if (localStorage.getItem('nkhoi_low_perf') === 'true') {
+        document.documentElement.classList.add('low-perf-mode');
+      }
+    } catch(e) {}
+  })();
+  window.toggleShopTheme = function() {
+    var cur = document.documentElement.getAttribute('data-theme') || 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    try { localStorage.setItem('nkhoi_theme', next); } catch(e) {}
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', next === 'dark' ? '#070b14' : '#f8fafc');
+    var btns = document.querySelectorAll('#themeToggleBtn, .theme-toggle-btn');
+    btns.forEach(function(btn) {
+      btn.setAttribute('title', next === 'dark' ? 'Chuyển sang giao diện Sáng' : 'Chuyển sang giao diện Tối');
+      btn.setAttribute('aria-label', next === 'dark' ? 'Chuyển sang giao diện Sáng' : 'Chuyển sang giao diện Tối');
+    });
+    if (typeof window.toast === 'function') {
+      window.toast(next === 'dark' ? '🌙 Chế độ nền Tối' : '☀️ Chế độ nền Sáng', 'success');
+    }
+  };
+</script>
+
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-brand-wrap">
+    <a class="brand" href="/" aria-label="NKhoi MMO Shop">
+      <svg class="brand-logo-img" viewBox="0 0 252 56" width="160" height="38" fill="none" aria-label="NKhoi Shop" style="display:block;height:38px;width:auto">
+        <defs>
+          <linearGradient id="brandShieldGradTop" x1="8" y1="4" x2="48" y2="52" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#38bdf8" />
+            <stop offset="50%" stop-color="#2563eb" />
+            <stop offset="100%" stop-color="#1d4ed8" />
+          </linearGradient>
+          <linearGradient id="brandTGradTop" x1="16" y1="12" x2="40" y2="44" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#ffffff" />
+            <stop offset="100%" stop-color="#93c5fd" />
+          </linearGradient>
+        </defs>
+        <!-- Shield Icon -->
+        <g transform="translate(4, 2)">
+          <path d="M26 3 L47 14 L47 38 L26 49 L5 38 L5 14 Z" fill="#0f172a" stroke="url(#brandShieldGradTop)" stroke-width="2.2" stroke-linejoin="round" />
+          <path d="M26 7 L43 16.5 L43 35.5 L26 45 L9 35.5 L9 16.5 Z" fill="url(#brandShieldGradTop)" fill-opacity="0.2" />
+          <path d="M16 37 V16.5 H21.2 L30.8 29.5 V16.5 H36 V37 H30.8 L21.2 24 V37 Z" fill="url(#brandTGradTop)" />
+          <circle cx="26" cy="11" r="2.2" fill="#38bdf8" />
+        </g>
+        <!-- Typography: TRNN is explicitly high-contrast -->
+        <g transform="translate(64, 13)">
+          <text x="0" y="21" font-family="system-ui, -apple-system, 'Be Vietnam Pro', 'Inter', sans-serif" font-size="22" font-weight="900" letter-spacing="1.5">
+            <tspan class="logo-trnn-text" fill="#ffffff">NG</tspan><tspan class="logo-kaz-text" fill="#38bdf8">KHOI</tspan>
+          </text>
+          <text x="1" y="34" font-family="system-ui, -apple-system, 'Be Vietnam Pro', 'Inter', sans-serif" font-size="8.5" font-weight="700" letter-spacing="2.8" class="logo-sub-text" fill="#94a3b8">
+            DIGITAL MMO SHOP
+          </text>
+        </g>
+      </svg>
+    </a>
+  </div>
+
+  <!-- Modern Integrated Topbar Navigation (Clean, Hierarchical 4 Pillars) -->
+  <nav class="desktop-nav-menu modern-market-nav" id="desktopNavMenu" aria-label="Menu chính">
+    <a href="/" class="dnav-link active" id="dNavHome" title="Trang chủ">
+      <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+      <span>Trang Chủ</span>
+    </a>
+    <a href="#homeFeaturedSection" class="dnav-link" id="topStoreNavBtn" title="Chợ Sản Phẩm &amp; Bản Quyền Số">
+      <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+      <span>Chợ Số</span>
+    </a>
+    <button type="button" class="dnav-link" id="topBuffNavBtn" title="Tăng Tương Tác &amp; MXH">
+      <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+      <span>Dịch Vụ MXH</span>
+    </button>
+    <a href="/thuebot" class="dnav-link bot-nav-btn" title="Thuê &amp; Vận Hành Bot Zalo Cloud">
+      <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M9 13v2"/><path d="M15 13v2"/></svg>
+      <span>Bot Zalo</span>
+    </a>
+    <button type="button" class="dnav-link ai-nav-btn" id="topAiNavBtn" title="Kho Tài Khoản AI, GG &amp; VPN" onclick="if (typeof window.openAiServicesModal === 'function') window.openAiServicesModal(); else if (typeof openAiServicesModal === 'function') openAiServicesModal();">
+      <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;color:#c084fc"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect></svg>
+      <span>Tài Khoản AI</span>
+    </button>
+    <!-- Dropdown: Nút Thêm trong thanh menu (Gợi ý: Nạp tiền, Cài đặt, Zalo, Web Con, Proxy) -->
+    <div class="dnav-dropdown-wrap" id="topNavMoreWrap">
+      <button type="button" class="dnav-link dnav-dropdown-trigger" id="topDropdownTrigger" aria-label="Mở menu Thêm tiện ích" title="Xem thêm tiện ích &amp; gợi ý nhanh">
+        <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" style="width:13px;height:13px"><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/><circle cx="5" cy="12" r="1.5"/></svg>
+        <span>Thêm</span>
+        <svg class="icon-svg dnav-arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:11px;height:11px;margin-left:2px"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="dnav-dropdown-menu" id="topDropdownMenu">
+        <!-- 1. Nạp tiền -->
+        <button id="topNavMoreTopup" class="dnav-dropdown-item" type="button" title="Nạp tiền VietQR Napas 3 giây">
+          <div class="dd-icon-box" style="width:30px;height:30px;border-radius:8px;background:rgba(34,197,94,0.12);color:#16a34a;display:flex;align-items:center;justify-content:center;flex-shrink:0">
+            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px;height:15px"><rect width="20" height="14" x="2" y="5" rx="2"/><line x1="12" y1="13" x2="12" y2="16"/><line x1="10.5" y1="14.5" x2="13.5" y2="14.5"/></svg>
+          </div>
+          <div class="dd-text">
+            <span class="dd-title">Nạp tiền <b style="font-size:10px;font-weight:700;color:#15803d;background:#dcfce7;padding:1px 6px;border-radius:10px;margin-left:4px">3 GIÂY</b></span>
+            <span class="dd-sub">VietQR Napas 24/7 tự động</span>
+          </div>
+        </button>
+
+        <!-- 2. Cài đặt -->
+        <button id="topNavMoreSettings" class="dnav-dropdown-item" type="button" title="Cài đặt hệ thống &amp; tài khoản">
+          <div class="dd-icon-box" style="width:30px;height:30px;border-radius:8px;background:rgba(100,116,139,0.12);color:#475569;display:flex;align-items:center;justify-content:center;flex-shrink:0">
+            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px;height:15px"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg>
+          </div>
+          <div class="dd-text">
+            <span class="dd-title">Cài đặt</span>
+            <span class="dd-sub">Cấu hình Shop &amp; bảo mật</span>
+          </div>
+        </button>
+
+        <!-- Kênh Hỗ trợ & Bot Telegram -->
+        <a href="https://t.me/NKHOI" target="_blank" rel="noopener noreferrer" class="dnav-dropdown-item" title="Chat CSKH Telegram 24/7 &amp; Bot Thông Báo" style="text-decoration:none">
+          <div class="dd-icon-box" style="width:30px;height:30px;border-radius:8px;background:rgba(34,158,217,0.14);color:#229ed9;display:flex;align-items:center;justify-content:center;flex-shrink:0">
+            <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor" style="width:15px;height:15px"><path d="m20.665 3.717-17.73 6.837c-1.21.486-1.203 1.161-.222 1.462l4.552 1.42 10.532-6.645c.498-.303.953-.14.579.192l-8.533 7.701h-.002l-.313 4.693c.46 0 .663-.211.921-.46l2.211-2.15 4.599 3.397c.847.467 1.457.227 1.668-.785l3.019-14.228c.309-1.239-.473-1.8-1.28-1.434z"/></svg>
+          </div>
+          <div class="dd-text">
+            <span class="dd-title">Hỗ trợ Telegram <b style="font-size:10px;font-weight:700;color:#0369a1;background:#e0f2fe;padding:1px 6px;border-radius:10px;margin-left:4px">@NKHOI</b></span>
+            <span class="dd-sub">Chat 24/7 &amp; bot nhận biến động</span>
+          </div>
+        </a>
+
+        <!-- 3. Tài Khoản AI & VPN -->
+        <button id="topNavMoreAiServices" class="dnav-dropdown-item" type="button" title="Kho Tài Khoản AI, GG, VPN &amp; MXH" onclick="if (typeof window.openAiServicesModal === 'function') window.openAiServicesModal(); else if (typeof openAiServicesModal === 'function') openAiServicesModal();">
+          <div class="dd-icon-box" style="width:30px;height:30px;border-radius:8px;background:rgba(168,85,247,0.14);color:#a855f7;display:flex;align-items:center;justify-content:center;flex-shrink:0">
+            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px;height:15px"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect></svg>
+          </div>
+          <div class="dd-text">
+            <span class="dd-title">Tài Khoản AI &amp; VPN <b style="font-size:10px;font-weight:700;color:#7e22ce;background:#f3e8ff;padding:1px 6px;border-radius:10px;margin-left:4px">150+ GÓI</b></span>
+            <span class="dd-sub">Gemini, GG One, ChatGPT, Key VPN</span>
+          </div>
+        </button>
+
+        <!-- 3. Acc Zalo -->
+        <button id="topNavMoreAccZalo" class="dnav-dropdown-item" type="button" title="Acc Zalo &amp; Thuê SIM OTP Tạo Nick" onclick="if (typeof openZaloRentalModal === 'function') openZaloRentalModal(); else { var b = document.getElementById('mDrawerOtpBtn'); if (b) b.click(); }">
+          <div class="dd-icon-box" style="width:30px;height:30px;border-radius:8px;background:rgba(0,104,255,0.12);display:flex;align-items:center;justify-content:center;flex-shrink:0">
+            <img src="/zalo-icon.webp" alt="Zalo" style="width:18px;height:18px;border-radius:4px;object-fit:cover;display:block">
+          </div>
+          <div class="dd-text">
+            <span class="dd-title">Acc Zalo <b style="font-size:10px;font-weight:700;color:#0369a1;background:#e0f2fe;padding:1px 6px;border-radius:10px;margin-left:4px">SIM OTP · NICK</b></span>
+            <span class="dd-sub">Thuê SIM tạo Acc Zalo &amp; kho nick</span>
+          </div>
+        </button>
+
+
+        <!-- 5. Web Con -->
+        <button id="childPanelNavBtn" class="dnav-dropdown-item child-panel-nav-btn" type="button" title="Thuê Web Con Riêng" onclick="if (typeof window.openChildPanelModal === 'function') window.openChildPanelModal();">
+          <div class="dd-icon-box" style="width:30px;height:30px;border-radius:8px;background:rgba(6,182,212,0.12);color:#0891b2;display:flex;align-items:center;justify-content:center;flex-shrink:0">
+            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px;height:15px"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </div>
+          <div class="dd-text">
+            <span class="dd-title">Web Con <b style="font-size:10px;font-weight:700;color:#0369a1;background:#e0f2fe;padding:1px 6px;border-radius:10px;margin-left:4px">60K/TH</b></span>
+            <span class="dd-sub">Thuê web MMO riêng tự động</span>
+          </div>
+        </button>
+
+        <!-- 5. Proxy -->
+        <button id="topNavMoreProxy" class="dnav-dropdown-item" type="button" title="Proxy Sạch IPv4 &amp; 4G Xoay">
+          <div class="dd-icon-box" style="width:30px;height:30px;border-radius:8px;background:rgba(245,158,11,0.12);color:#d97706;display:flex;align-items:center;justify-content:center;flex-shrink:0">
+            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px;height:15px"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+          </div>
+          <div class="dd-text">
+            <span class="dd-title">Proxy <b style="font-size:10px;font-weight:700;color:#b45309;background:#fef3c7;padding:1px 6px;border-radius:10px;margin-left:4px">IPv4/4G</b></span>
+            <span class="dd-sub">Proxy sạch IPv4 &amp; 4G tốc độ cao</span>
+          </div>
+        </button>
+
+        <!-- Tiện ích phụ (bảng giá, affiliate, api) -->
+        <button id="topPricingNavBtn" class="dnav-dropdown-item" type="button" title="Bảng Giá Dịch Vụ &amp; Cấp Bậc VIP" style="border-top:1px dashed var(--border);margin-top:2px;padding-top:6px">
+          <div class="dd-icon-box" style="width:30px;height:30px;border-radius:8px;background:rgba(37,99,235,0.08);color:#2563eb;display:flex;align-items:center;justify-content:center;flex-shrink:0">
+            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px;height:15px"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <div class="dd-text"><span class="dd-title">Bảng Giá &amp; Cấp Bậc VIP</span><span class="dd-sub">Chiết khấu đến +4.5%</span></div>
+        </button>
+        <button id="affiliateNavTopBtn" class="dnav-dropdown-item affiliate-nav-btn hidden" type="button" title="Tiếp Thị Liên Kết">
+          <div class="dd-icon-box" style="width:30px;height:30px;border-radius:8px;background:rgba(34,197,94,0.08);color:#16a34a;display:flex;align-items:center;justify-content:center;flex-shrink:0">
+            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px;height:15px"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" y1="8" x2="19" y2="14"/><line x1="22" y1="11" x2="16" y2="11"/></svg>
+          </div>
+          <div class="dd-text"><span class="dd-title">Kiếm Tiền Affiliate</span><span class="dd-sub">Nhận 7% hoa hồng vĩnh viễn</span></div>
+        </button>
+        <button id="apiNavTopBtn" class="dnav-dropdown-item api-nav-btn" type="button" title="Tài Liệu &amp; Kết Nối API Đại Lý">
+          <div class="dd-icon-box" style="width:30px;height:30px;border-radius:8px;background:rgba(124,58,237,0.08);color:#7c3aed;display:flex;align-items:center;justify-content:center;flex-shrink:0">
+            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px;height:15px"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg>
+          </div>
+          <div class="dd-text"><span class="dd-title">Cổng API Đại Lý</span><span class="dd-sub">Kết nối Bot &amp; Web MMO</span></div>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="top-actions">
+    <!-- Theme Toggle (Light / Dark) -->
+    <button id="themeToggleBtn" class="btn btn-ghost theme-toggle-btn" type="button" aria-label="Chuyển giao diện Sáng / Tối" title="Chuyển đổi giao diện Sáng / Tối" onclick="window.toggleShopTheme && window.toggleShopTheme()">
+      <svg class="icon-svg theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      <svg class="icon-svg theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+    </button>
+    <!-- Cart Trigger -->
+    <button id="cartNavBtn" class="btn btn-ghost cart-nav-btn" type="button" title="Mở Giỏ Hàng Mua Sắm">
+      <span style="position:relative;display:inline-flex;align-items:center">
+        <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:15px;height:15px"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <span id="cartCountBadge" class="cart-badge-count" style="display:none">0</span>
+      </span>
+      <span class="cart-btn-text">Giỏ Hàng</span>
+    </button>
+    <!-- Wallet Indicator & Quick Topup Action -->
+    <span id="wallet" class="wallet"></span>
+    <button id="childOwnerNavTopBtn" class="btn btn-primary child-owner-nav-btn hidden">
+      <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      <span>Quản trị Shop</span>
+    </button>
+    <button id="adminNavTopBtn" class="btn btn-ghost admin-nav-btn hidden">
+      <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      <span>Quản trị</span>
+    </button>
+    <button id="profileNavTopBtn" class="btn btn-ghost profile-nav-btn hidden">
+      <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      <span>Tài Khoản</span>
+    </button>
+    <button id="loginBtn" class="btn btn-ghost">Đăng nhập</button>
+    <button id="registerBtn" class="btn btn-primary">Tạo tài khoản</button>
+    <button id="mobileMenuToggleBtn" class="btn btn-ghost mobile-menu-toggle-btn" type="button" aria-label="Mở Menu Tiện Ích" title="Menu Danh Mục &amp; Tiện Ích">
+      <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="width:20px;height:20px;margin:0"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile Drawer Inline Helper Script -->
+<script>
+function openMobileNavDrawer() {
+  var overlay = document.getElementById('mobileDrawerOverlay');
+  var drawer = document.getElementById('mobileNavDrawer');
+  if (overlay) overlay.classList.remove('hidden');
+  if (drawer) drawer.classList.remove('hidden');
+  document.body.classList.add('drawer-open');
+}
+function closeMobileNavDrawer() {
+  var overlay = document.getElementById('mobileDrawerOverlay');
+  var drawer = document.getElementById('mobileNavDrawer');
+  if (overlay) overlay.classList.add('hidden');
+  if (drawer) drawer.classList.add('hidden');
+  document.body.classList.remove('drawer-open');
+}
+function toggleMobileNavDrawer() {
+  var drawer = document.getElementById('mobileNavDrawer');
+  if (drawer && !drawer.classList.contains('hidden')) {
+    closeMobileNavDrawer();
+  } else {
+    openMobileNavDrawer();
+  }
+}
+window.openMobileNavDrawer = openMobileNavDrawer;
+window.closeMobileNavDrawer = closeMobileNavDrawer;
+window.toggleMobileNavDrawer = toggleMobileNavDrawer;
+</script>
+
+<!-- Mobile Navigation Drawer Overlay & Panel -->
+<div id="mobileDrawerOverlay" class="mobile-drawer-overlay hidden" onclick="closeMobileNavDrawer()"></div>
+<aside id="mobileNavDrawer" class="mobile-nav-drawer hidden" aria-label="Menu Tiện Ích Điện Thoại">
+  <div class="m-drawer-top-brand" style="padding:14px 18px 10px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--border);">
+    <a class="brand" href="/" aria-label="NKhoi MMO Shop" onclick="closeMobileNavDrawer()" style="display:inline-flex;align-items:center;text-decoration:none;">
+      <svg class="brand-logo-img" viewBox="0 0 252 56" width="140" height="32" fill="none" aria-label="NKhoi Shop" style="display:block;height:32px;width:auto">
+        <defs>
+          <linearGradient id="brandShieldGradDrawer" x1="8" y1="4" x2="48" y2="52" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#38bdf8" />
+            <stop offset="50%" stop-color="#2563eb" />
+            <stop offset="100%" stop-color="#1d4ed8" />
+          </linearGradient>
+          <linearGradient id="brandTGradDrawer" x1="16" y1="12" x2="40" y2="44" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#ffffff" />
+            <stop offset="100%" stop-color="#93c5fd" />
+          </linearGradient>
+        </defs>
+        <g transform="translate(4, 2)">
+          <path d="M26 3 L47 14 L47 38 L26 49 L5 38 L5 14 Z" fill="#0f172a" stroke="url(#brandShieldGradDrawer)" stroke-width="2.2" stroke-linejoin="round" />
+          <path d="M26 7 L43 16.5 L43 35.5 L26 45 L9 35.5 L9 16.5 Z" fill="url(#brandShieldGradDrawer)" fill-opacity="0.2" />
+          <path d="M16 37 V16.5 H21.2 L30.8 29.5 V16.5 H36 V37 H30.8 L21.2 24 V37 Z" fill="url(#brandTGradDrawer)" />
+          <circle cx="26" cy="11" r="2.2" fill="#38bdf8" />
+        </g>
+        <g transform="translate(64, 13)">
+          <text x="0" y="21" font-family="system-ui, -apple-system, 'Be Vietnam Pro', 'Inter', sans-serif" font-size="22" font-weight="900" letter-spacing="1.5">
+            <tspan class="logo-trnn-text" fill="#ffffff">NG</tspan><tspan class="logo-kaz-text" fill="#38bdf8">KHOI</tspan>
+          </text>
+          <text x="1" y="34" font-family="system-ui, -apple-system, 'Be Vietnam Pro', 'Inter', sans-serif" font-size="8.5" font-weight="700" letter-spacing="2.8" class="logo-sub-text" fill="#94a3b8">
+            DIGITAL MMO SHOP
+          </text>
+        </g>
+      </svg>
+    </a>
+    <div style="display:flex;align-items:center;gap:8px">
+      <button type="button" class="btn btn-ghost theme-toggle-btn m-drawer-theme-btn" aria-label="Chuyển giao diện Sáng / Tối" title="Chuyển đổi giao diện Sáng / Tối" onclick="window.toggleShopTheme && window.toggleShopTheme()" style="width:34px;height:34px;min-width:34px;border-radius:10px">
+        <svg class="icon-svg theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:16px;height:16px"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-svg theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:16px;height:16px"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      </button>
+      <button type="button" id="mDrawerCloseBtn" class="m-drawer-close-btn" aria-label="Đóng menu" onclick="closeMobileNavDrawer()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="width:20px;height:20px"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="m-drawer-header">
+    <div class="m-drawer-user-info" id="mDrawerUserInfo">
+      <!-- Dynamic via JS: Avatar / Username / Wallet or Guest login CTA -->
+      <div class="m-drawer-guest-box">
+        <div class="m-guest-avatar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:22px;height:22px"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </div>
+        <div class="m-guest-info">
+          <span class="m-guest-title">Khách vãng lai</span>
+          <span class="m-guest-sub">Đăng nhập để nhận ưu đãi VIP</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="m-drawer-body">
+    <!-- Quick Actions Grid -->
+    <div class="m-drawer-quick-actions" id="mDrawerQuickActions">
+      <button type="button" id="mDrawerTopupBtn" class="m-quick-btn m-quick-topup">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><rect width="20" height="14" x="2" y="5" rx="2"/><line x1="12" y1="13" x2="12" y2="16"/><line x1="10.5" y1="14.5" x2="13.5" y2="14.5"/></svg>
+        <span>Nạp Tiền</span>
+      </button>
+      <button type="button" id="mDrawerCartBtn" class="m-quick-btn m-quick-cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <span>Giỏ Hàng (<b id="mDrawerCartCount">0</b>)</span>
+      </button>
+    </div>
+
+    <!-- Group: Dịch vụ & Mặt hàng -->
+    <div class="m-drawer-section-title">DỊCH VỤ &amp; SẢN PHẨM</div>
+    <div class="m-drawer-menu-list">
+      <a href="/thuebot" class="m-drawer-item" style="text-decoration:none;">
+        <div class="m-drawer-item-icon" style="background:rgba(168,85,247,0.18);color:#c084fc;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M9 13v2"/><path d="M15 13v2"/></svg>
+        </div>
+        <div class="m-drawer-item-text">
+          <span class="m-item-title" style="color:#c084fc;font-weight:700">Thuê &amp; Chỉnh Sửa Bot Zalo</span>
+          <span class="m-item-desc">Quét QR đăng nhập, quản lý nhóm &amp; chỉnh sửa bot</span>
+        </div>
+        <span class="m-drawer-badge glow-purple">BOT VIP</span>
+      </a>
+      <button type="button" id="mDrawerStoreBtn" class="m-drawer-item">
+        <div class="m-drawer-item-icon store-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+        </div>
+        <div class="m-drawer-item-text">
+          <span class="m-item-title">Cửa Hàng Sản Phẩm Số</span>
+          <span class="m-item-desc">Tài khoản, Source Bot, Tool MMO</span>
+        </div>
+      </button>
+
+      <button type="button" id="mDrawerAiBtn" class="m-drawer-item" onclick="closeMobileNavDrawer(); if (typeof window.openAiServicesModal === 'function') window.openAiServicesModal(); else if (typeof openAiServicesModal === 'function') openAiServicesModal();">
+        <div class="m-drawer-item-icon" style="background:rgba(168,85,247,0.18);color:#c084fc">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect></svg>
+        </div>
+        <div class="m-drawer-item-text">
+          <span class="m-item-title">Kho Tài Khoản AI, GG &amp; VPN</span>
+          <span class="m-item-desc">Gemini Pro, GG One 5TB, ChatGPT, Key VPN</span>
+        </div>
+        <span class="m-drawer-badge glow-purple">HOT</span>
+      </button>
+
+      <button type="button" id="mDrawerBuffBtn" class="m-drawer-item">
+        <div class="m-drawer-item-icon buff-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+        </div>
+        <div class="m-drawer-item-text">
+          <span class="m-item-title">Tăng Tương Tác MXH</span>
+          <span class="m-item-desc">Buff Like, Sub, View TikTok, Facebook</span>
+        </div>
+        <span class="m-drawer-badge glow-cyan">HOT</span>
+      </button>
+
+      <button type="button" id="mDrawerProxyBtn" class="m-drawer-item">
+        <div class="m-drawer-item-icon" style="background:rgba(168,85,247,0.18);color:#c084fc">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+        </div>
+        <div class="m-drawer-item-text">
+          <span class="m-item-title">Mua Proxy IPv4 / 4G</span>
+          <span class="m-item-desc">Proxy Tĩnh &amp; Xoay tự động chỉ từ 1.500đ/ngày</span>
+        </div>
+        <span class="m-drawer-badge glow-purple">MỚI</span>
+      </button>
+
+      <button type="button" id="mDrawerDomainBtn" class="m-drawer-item">
+        <div class="m-drawer-item-icon" style="background:rgba(16,185,129,0.18);color:#34d399">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        </div>
+        <div class="m-drawer-item-text">
+          <span class="m-item-title">Mua Tên Miền &amp; Quản Lý DNS</span>
+          <span class="m-item-desc">Đăng ký tự động, đổi NS &amp; trỏ bản ghi DNS tự do</span>
+        </div>
+        <span class="m-drawer-badge glow-green">TỰ ĐỘNG</span>
+      </button>
+
+      <button type="button" id="mDrawerOtpBtn" class="m-drawer-item">
+        <div class="m-drawer-item-icon" style="background:rgba(0,104,255,0.18);display:flex;align-items:center;justify-content:center">
+          <img src="/zalo-icon.webp" alt="Zalo" style="width:20px;height:20px;border-radius:4px;object-fit:cover;display:block" onerror="this.outerHTML='<svg viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'currentColor\' stroke-width=\'2\'><rect x=\'3\' y=\'3\' width=\'7\' height=\'7\' rx=\'1.5\'></rect><rect x=\'14\' y=\'3\' width=\'7\' height=\'7\' rx=\'1.5\'></rect><rect x=\'14\' y=\'14\' width=\'7\' height=\'7\' rx=\'1.5\'></rect><rect x=\'3\' y=\'14\' width=\'7\' height=\'7\' rx=\'1.5\'></rect></svg>'">
+        </div>
+        <div class="m-drawer-item-text">
+          <span class="m-item-title">Acc Zalo &amp; SIM OTP</span>
+          <span class="m-item-desc">Thuê SIM tạo Nick &amp; kho tài khoản Zalo</span>
+        </div>
+        <span class="m-drawer-badge glow-cyan">HOT</span>
+      </button>
+
+      <button type="button" id="mDrawerPricingBtn" class="m-drawer-item">
+        <div class="m-drawer-item-icon" style="background:rgba(245,158,11,0.18);color:#fbbf24">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+        </div>
+        <div class="m-drawer-item-text">
+          <span class="m-item-title">Bảng Giá Dịch Vụ &amp; Cấp Bậc</span>
+          <span class="m-item-desc">Tra cứu giá Buff MXH, Web con &amp; ưu đãi VIP</span>
+        </div>
+        <span class="m-drawer-badge glow-amber">GIÁ TỐT</span>
+      </button>
+    </div>
+
+    <!-- Group: Tiện ích & Đại lý -->
+    <div class="m-drawer-section-title">TIỆN ÍCH &amp; ĐẠI LÝ</div>
+    <div class="m-drawer-menu-list">
+      <button type="button" id="mDrawerChildPanelBtn" class="m-drawer-item">
+        <div class="m-drawer-item-icon cp-icon" style="background:rgba(56,189,248,0.18);color:#38bdf8">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        </div>
+        <div class="m-drawer-item-text">
+          <span class="m-item-title">Thuê Web Con Riêng</span>
+          <span class="m-item-desc">Tự động kết nối, tên miền &amp; thương hiệu riêng</span>
+        </div>
+        <span class="m-drawer-badge glow-cyan"><del style="font-size:9px;opacity:0.7;margin-right:3px">70K</del>60K/TH</span>
+      </button>
+
+      <button type="button" id="mDrawerApiBtn" class="m-drawer-item">
+        <div class="m-drawer-item-icon api-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg>
+        </div>
+        <div class="m-drawer-item-text">
+          <span class="m-item-title">Cổng API Đại Lý</span>
+          <span class="m-item-desc">Kết nối Bot, Web con &amp; MMO tự động</span>
+        </div>
+        <span class="m-drawer-badge glow-purple">OPEN API</span>
+      </button>
+
+      <button type="button" id="mDrawerAffBtn" class="m-drawer-item">
+        <div class="m-drawer-item-icon aff-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" y1="8" x2="19" y2="14"/><line x1="22" y1="11" x2="16" y2="11"/></svg>
+        </div>
+        <div class="m-drawer-item-text">
+          <span class="m-item-title">Tiếp Thị Liên Kết (Affiliate)</span>
+          <span class="m-item-desc">Giới thiệu bạn bè nhận hoa hồng vĩnh viễn</span>
+        </div>
+        <span class="m-drawer-badge glow-green" id="mDrawerAffBadge">+7%</span>
+      </button>
+
+      <button type="button" id="mDrawerOrdersBtn" class="m-drawer-item">
+        <div class="m-drawer-item-icon orders-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m16.5 9.4-9-5.19M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.29 7 12 12 20.71 7"/><line x1="12" y1="22" x2="12" y2="12"/></svg>
+        </div>
+        <div class="m-drawer-item-text">
+          <span class="m-item-title">Lịch Sử Đơn Hàng</span>
+          <span class="m-item-desc">Tra cứu key, tài khoản và đơn đã mua</span>
+        </div>
+      </button>
+
+      <button type="button" id="mDrawerAdminBtn" class="m-drawer-item hidden">
+        <div class="m-drawer-item-icon admin-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <div class="m-drawer-item-text">
+          <span class="m-item-title" style="color:#ef4444;font-weight:700">Bảng Quản Trị Shop</span>
+          <span class="m-item-desc">Duyệt nạp tiền, sản phẩm &amp; cài đặt</span>
+        </div>
+      </button>
+
+      <button type="button" id="mDrawerChildOwnerBtn" class="m-drawer-item hidden">
+        <div class="m-drawer-item-icon" style="color:#38bdf8;background:rgba(56,189,248,0.12)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+        </div>
+        <div class="m-drawer-item-text">
+          <span class="m-item-title" style="color:#38bdf8;font-weight:700">Quản Trị Shop Con</span>
+          <span class="m-item-desc">Đổi logo, % lãi, xem doanh thu &amp; đơn hàng</span>
+        </div>
+      </button>
+    </div>
+
+    <!-- Group: Chính sách & Điều khoản -->
+    <div class="m-drawer-section-title">CHÍNH SÁCH &amp; HỖ TRỢ</div>
+    <div class="m-drawer-menu-list">
+      <a href="/dieu-khoan-su-dung" class="m-drawer-item" style="text-decoration:none">
+        <div class="m-drawer-item-icon" style="background:rgba(56,189,248,0.15);color:#38bdf8">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+        </div>
+        <div class="m-drawer-item-text">
+          <span class="m-item-title">Điều Khoản Sử Dụng</span>
+          <span class="m-item-desc">Quy định giao dịch &amp; sử dụng dịch vụ</span>
+        </div>
+      </a>
+      <a href="/chinh-sach-bao-mat" class="m-drawer-item" style="text-decoration:none">
+        <div class="m-drawer-item-icon" style="background:rgba(34,197,94,0.15);color:#22c55e">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        </div>
+        <div class="m-drawer-item-text">
+          <span class="m-item-title">Chính Sách Bảo Mật</span>
+          <span class="m-item-desc">Bảo vệ dữ liệu cá nhân theo NĐ 13</span>
+        </div>
+      </a>
+      <a href="/chinh-sach-hoan-tien" class="m-drawer-item" style="text-decoration:none">
+        <div class="m-drawer-item-icon" style="background:rgba(59,130,246,0.15);color:#3b82f6">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2.5 2v6h6M21.5 22v-6h-6"/><path d="M22 11.5A10 10 0 0 0 3.2 7.2M2 12.5a10 10 0 0 0 18.8 4.2"/></svg>
+        </div>
+        <div class="m-drawer-item-text">
+          <span class="m-item-title">Chính Sách Hoàn Tiền</span>
+          <span class="m-item-desc">Bảo hành 1 đổi 1 &amp; xử lý sự cố</span>
+        </div>
+      </a>
+      <a href="/lien-he" class="m-drawer-item" style="text-decoration:none">
+        <div class="m-drawer-item-icon" style="background:rgba(245,158,11,0.15);color:#f59e0b">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </div>
+        <div class="m-drawer-item-text">
+          <span class="m-item-title">Trung Tâm Hỗ Trợ 24/7</span>
+          <span class="m-item-desc">Zalo, Telegram &amp; Đối soát giao dịch</span>
+        </div>
+      </a>
+    </div>
+  </div>
+
+  <div class="m-drawer-footer" id="mDrawerFooter">
+    <button type="button" id="mDrawerLoginBtn" class="btn btn-primary" style="width:100%;justify-content:center;padding:12px;font-weight:700">
+      Đăng Nhập / Tạo Tài Khoản
+    </button>
+  </div>
+</aside>
+
+<main class="wrap">
+  <!-- PRIMARY STOREFRONT VIEW -->
+  <div id="storefrontView">
+  <!-- ==========================================================================
+       SECTION 1 & 2: PC 2-COLUMN COMMAND CENTER (HERO + 4 CORE PILLARS)
+       ========================================================================== -->
+  <div class="pc-above-fold-shell">
+  <section class="marketplace-command-hero">
+    <div class="mch-badge-strip">
+      <span class="cyber-pulse-dot"></span>
+      <span>HẠ TẦNG DỊCH VỤ SỐ &amp; TỰ ĐỘNG HÓA MMO 24/7</span>
+    </div>
+
+    <h1 class="mch-headline">
+      Sàn Dịch Vụ Số &amp;<br>
+      <span class="gradient-text-electric">Tài Nguyên MMO Tự Động Hóa</span>
+    </h1>
+
+    <p class="mch-subtitle">
+      Khám phá kho Source Bot Zalo AI, mạng Proxy sạch IPv4/4G tốc độ cao, dịch vụ tăng trưởng mạng xã hội đa nền tảng và cổng thanh toán VietQR tự động 3 giây.
+    </p>
+
+    <!-- Chợ Dev Featured Badges (Nền sáng hiện badge Trắng, nền tối hiện badge Đen) -->
+    <style id="chodevThemeBadgeStyle">
+      html:not([data-theme="dark"]) .mch-chodev-badge-wrap .chodev-badge-dark { display: none !important; }
+      html:not([data-theme="dark"]) .mch-chodev-badge-wrap .chodev-badge-light { display: inline-block !important; }
+      html[data-theme="dark"] .mch-chodev-badge-wrap .chodev-badge-light { display: none !important; }
+      html[data-theme="dark"] .mch-chodev-badge-wrap .chodev-badge-dark { display: inline-block !important; }
+    </style>
+    <div class="mch-chodev-badge-wrap">
+      <iframe
+        class="chodev-badge chodev-badge-light"
+        src="https://chodev.pro/embed/badge/nkhoi-trung-tam-mmo?theme=light"
+        width="250"
+        height="54"
+        allowtransparency="true"
+        style="border: none; overflow: hidden; border-radius: 14px; background: transparent;"
+        title="Featured on Chợ Dev (Light)"
+      >
+        <a href="https://chodev.pro/p/nkhoi-trung-tam-mmo" target="_blank" rel="noopener">Featured on Chợ Dev</a>
+      </iframe>
+      <iframe
+        class="chodev-badge chodev-badge-dark"
+        src="https://chodev.pro/embed/badge/nkhoi-trung-tam-mmo?theme=dark"
+        width="250"
+        height="54"
+        allowtransparency="true"
+        style="border: none; overflow: hidden; border-radius: 14px; background: transparent;"
+        title="Featured on Chợ Dev (Dark)"
+      >
+        <a href="https://chodev.pro/p/nkhoi-trung-tam-mmo" target="_blank" rel="noopener">Featured on Chợ Dev</a>
+      </iframe>
+    </div>
+
+    <!-- Logged-in Telegram Voucher Promo Banner (Chưa liên kết Telegram) -->
+    <div id="homeTelegramRewardBanner" class="home-tele-reward-banner hidden">
+      <div class="htr-bg-glow"></div>
+      <div class="htr-card-inner">
+        <div class="htr-left">
+          <div class="htr-icon-badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" class="htr-tele-icon"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+            <span class="htr-gift-tag">🎁</span>
+          </div>
+          <div class="htr-text">
+            <div class="htr-pill-row">
+              <span class="htr-pill">QUÀ TẶNG THÀNH VIÊN</span>
+              <span class="htr-sparkle">✨ 1 LẦN DUY NHẤT</span>
+            </div>
+            <h3 class="htr-title">Liên kết Telegram nhận ngay Voucher giảm <span class="htr-percent-highlight" id="htrPercentText">3%</span></h3>
+            <p class="htr-desc">Tự động nhận biến động số dư VietQR, thông báo đơn hàng tức thì và tặng ngay mã Voucher giảm <b id="htrDescPercentText">3%</b> cho đơn hàng tiếp theo!</p>
+          </div>
+        </div>
+        <div class="htr-right">
+          <button type="button" class="btn-htr-claim" id="btnClaimTelegramReward">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" style="width:16px;height:16px"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+            <span>Liên Kết Nhận Voucher ↗</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Center Omnibox Search Command Center -->
+    <div class="mch-search-container">
+      <div class="mch-search-bar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" class="mch-search-icon"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" id="homeCatalogSearchInput" placeholder="Tìm kiếm nhanh (Bot Zalo, Tool MMO, Proxy, SIM OTP, Tài khoản AI)..." autocomplete="off">
+        <button type="button" id="homeCatalogClearSearch" class="hsi-clear hidden" title="Xóa tìm kiếm">&times;</button>
+      </div>
+      <div class="mch-trending-tags">
+        <span class="mch-tag-label">Từ khóa hot:</span>
+        <button type="button" class="mch-tag-chip" onclick="if(window.openAiServicesModal) window.openAiServicesModal();">#TàiKhoảnAI</button>
+        <button type="button" class="mch-tag-chip" onclick="if(window.openAiServicesModal) window.openAiServicesModal();">#VPN</button>
+        <button type="button" class="mch-tag-chip" onclick="if(window.filterCatalogSearch) window.filterCatalogSearch('Bot'); else { var inp = document.getElementById('homeCatalogSearchInput'); if(inp){ inp.value='Bot'; inp.dispatchEvent(new Event('input')); } }">#SourceBot</button>
+        <button type="button" class="mch-tag-chip" onclick="if(window.filterCatalogSearch) window.filterCatalogSearch('Proxy'); else { var inp = document.getElementById('homeCatalogSearchInput'); if(inp){ inp.value='Proxy'; inp.dispatchEvent(new Event('input')); } }">#ProxySạch</button>
+        <button type="button" class="mch-tag-chip" onclick="if(window.filterCatalogSearch) window.filterCatalogSearch('Zalo'); else { var inp = document.getElementById('homeCatalogSearchInput'); if(inp){ inp.value='Zalo'; inp.dispatchEvent(new Event('input')); } }">#ZaloOTP</button>
+      </div>
+    </div>
+
+    <!-- Quick Action Launcher Buttons -->
+    <div class="mch-quick-actions">
+      <a href="#homeFeaturedSection" class="btn btn-hero-primary" id="heroStoreBtn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" style="width:16px;height:16px"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+        <span>Khám Phá Chợ Số</span>
+      </a>
+      <button type="button" class="btn btn-hero-accent" id="heroAffBtn" title="Kiếm Tiền Tiếp Thị / Cộng Tác Viên Nhận 7% Hoa Hồng Vĩnh Viễn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" style="width:16px;height:16px"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" y1="8" x2="19" y2="14"/><line x1="22" y1="11" x2="16" y2="11"/></svg>
+        <span id="heroAffBtnText">Cộng Tác Viên (+7% Hoa Hồng)</span>
+      </button>
+      <a href="/thuebot" class="btn btn-hero-ghost" id="heroThueBotBtn" title="Thuê &amp; Vận Hành Bot Zalo Cloud AI" style="text-decoration:none">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" style="width:16px;height:16px"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M9 13v2"/><path d="M15 13v2"/></svg>
+        <span>Thuê Bot</span>
+      </a>
+      <button type="button" class="btn btn-hero-ghost" id="heroAccZaloBtn" title="Acc Zalo &amp; Thuê SIM OTP Tạo Nick" onclick="if (typeof openZaloRentalModal === 'function') openZaloRentalModal(); else { var b = document.getElementById('mDrawerOtpBtn'); if (b) b.click(); }">
+        <img src="/zalo-icon.webp" alt="Zalo" style="width:16px;height:16px;border-radius:3px;object-fit:cover;display:inline-block;vertical-align:middle" onerror="this.outerHTML='<svg viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'currentColor\' stroke-width=\'2.2\' style=\'width:16px;height:16px\'><path d=\'M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z\'/></svg>'">
+        <span>Acc Zalo</span>
+      </button>
+      <button type="button" class="btn btn-hero-ghost" id="heroAiServicesBtn" title="Kho Tài Khoản AI, GG &amp; VPN" onclick="if (typeof window.openAiServicesModal === 'function') window.openAiServicesModal(); else if (typeof openAiServicesModal === 'function') openAiServicesModal();">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" style="width:16px;height:16px;color:#c084fc"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect></svg>
+        <span>Tài Khoản AI &amp; VPN</span>
+      </button>
+      <button type="button" class="btn btn-hero-ghost" id="heroTileChildPanel">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" style="width:16px;height:16px"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/></svg>
+        <span>Thuê Web Con</span>
+      </button>
+    </div>
+
+    <!-- Live Service SLA Badges Strip -->
+    <div class="mch-sla-strip">
+      <div class="mch-sla-item">
+        <div class="sla-icon text-cyan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></div>
+        <div class="sla-text"><b>Bàn Giao Tự Động</b><span>Kích hoạt trong 3 giây</span></div>
+      </div>
+      <div class="mch-sla-item">
+        <div class="sla-icon text-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></div>
+        <div class="sla-text"><b>Bảo Hành 1 Đổi 1</b><span>Hoàn tiền 100% nếu lỗi</span></div>
+      </div>
+      <div class="mch-sla-item">
+        <div class="sla-icon text-purple"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></div>
+        <div class="sla-text"><b>Kỹ Thuật Trực 24/7</b><span>Hỗ trợ qua Ultraviewer</span></div>
+      </div>
+      <div class="mch-sla-item">
+        <div class="sla-icon text-amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></div>
+        <div class="sla-text"><b>Ưu Đãi Đại Lý VIP</b><span>Chiết khấu đến +4.5%</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SECTION 2: 4-PILLAR CORE SERVICES MATRIX
+       ========================================================================== -->
+  <section class="marketplace-pillars-section" id="servicesHub">
+    <div class="section-head-market">
+      <div class="shm-badge"><span class="cyber-pulse-dot"></span> 4 TRỤ CỘT DỊCH VỤ CỐT LÕI</div>
+      <h2 class="shm-title">Hệ Sinh Thái Dịch Vụ &amp; Tự Động Hóa MMO</h2>
+      <p class="shm-desc">Giải pháp chuyên sâu được kiểm thử nghiêm ngặt, sẵn sàng vận hành liên tục 24/7 và hỗ trợ kết nối API cho đại lý.</p>
+    </div>
+
+    <div class="market-pillars-grid">
+      <!-- Pillar 1: Automation & Bots -->
+      <article class="market-pillar-card" id="hubCardBot">
+        <div class="pillar-card-head">
+          <div class="pillar-icon pillar-icon-bot">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M9 13v2"/><path d="M15 13v2"/></svg>
+          </div>
+          <span class="pillar-badge glow-purple">FULL SOURCE &bull; CLOUD</span>
+        </div>
+        <div class="pillar-card-body">
+          <h3 class="pillar-title">Tự Động Hóa &amp; Bot Zalo</h3>
+          <p class="pillar-desc">Source bot duyệt thành viên tự động, cào tương tác, quản lý nhóm và dịch vụ thuê bot cloud online 24/24.</p>
+        </div>
+        <div class="pillar-card-footer">
+          <a href="/thuebot" class="btn btn-pillar-action" id="heroTileBot">
+            <span>Thuê &amp; Quản Lý Bot</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:13px;height:13px"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- Pillar 2: Clean Proxy Infrastructure -->
+      <article class="market-pillar-card" id="hubCardProxy">
+        <div class="pillar-card-head">
+          <div class="pillar-icon pillar-icon-proxy">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+          </div>
+          <span class="pillar-badge glow-green">IPV4 &bull; 4G XOAY</span>
+        </div>
+        <div class="pillar-card-body">
+          <h3 class="pillar-title">Proxy Sạch IPv4 &amp; 4G</h3>
+          <p class="pillar-desc">Hệ thống Proxy IPv4 dùng riêng và mạng Proxy 4G xoay đa nhà mạng tốc độ cao, hỗ trợ HTTP/SOCKS5 không giới hạn băng thông.</p>
+        </div>
+        <div class="pillar-card-footer">
+          <button type="button" class="btn btn-pillar-action" id="heroTileProxy">
+            <span>Khám Phá Proxy Sạch</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:13px;height:13px"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+        </div>
+      </article>
+
+      <!-- Pillar 3: Growth & Social Services -->
+      <article class="market-pillar-card" id="hubCardBuff">
+        <div class="pillar-card-head">
+          <div class="pillar-icon pillar-icon-buff">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </div>
+          <span class="pillar-badge glow-cyan">50+ SERVER &bull; SIM SẠCH</span>
+        </div>
+        <div class="pillar-card-body">
+          <h3 class="pillar-title">Tăng Trưởng MXH &amp; SIM OTP</h3>
+          <p class="pillar-desc">Tăng Like, Follow, View TikTok, Facebook, Instagram và thuê số SIM nhận mã xác minh OTP Zalo tức thì.</p>
+        </div>
+        <div class="pillar-card-footer">
+          <button type="button" class="btn btn-pillar-action" id="heroTileBuff">
+            <span>Mở Dịch Vụ MXH &amp; OTP</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:13px;height:13px"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+        </div>
+      </article>
+
+      <!-- Pillar 4: Reseller & Developer Solutions -->
+      <article class="market-pillar-card" id="hubCardReseller">
+        <div class="pillar-card-head">
+          <div class="pillar-icon pillar-icon-reseller">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </div>
+          <span class="pillar-badge glow-amber">60K/TH &bull; REST API</span>
+        </div>
+        <div class="pillar-card-body">
+          <h3 class="pillar-title">Giải Pháp Đại Lý &amp; Cổng API</h3>
+          <p class="pillar-desc">Khởi tạo website bán lẻ MMO mang thương hiệu riêng tự động và tích hợp hệ sinh thái qua REST API.</p>
+        </div>
+        <div class="pillar-card-footer">
+          <button type="button" class="btn btn-pillar-action" id="heroTileChildPanelPillar" onclick="if(window.openChildPanelModal) window.openChildPanelModal();">
+            <span>Thuê Web Con Ngay</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:13px;height:13px"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+        </div>
+      </article>
+    </div>
+
+    <!-- Hidden legacy hooks to guarantee 100% JS backwards compatibility -->
+    <div style="display:none" aria-hidden="true">
+      <button id="topProxyNavBtn" type="button"></button>
+      <button id="topAccZaloNavBtn" type="button" onclick="if (typeof openZaloRentalModal === 'function') openZaloRentalModal();"></button>
+      <button id="heroTileZalo" type="button"></button>
+      <button id="hubCardZalo" type="button"></button>
+      <button id="hubCardCardDeposit" type="button"></button>
+      <button id="homeOpenStoreBtn" type="button"></button>
+      <div id="accountResult"></div>
+      <div id="adminResult"></div>
+      <button id="profileBtn" type="button"></button>
+      <button id="ordersBtn" type="button"></button>
+      <button id="topupBtn" type="button"></button>
+      <button id="apiDocsBtn" type="button"></button>
+      <div id="adminPublicPanel"><button id="adminBtn" type="button"></button></div>
+    </div>
+  </section>
+  </div> <!-- /.pc-above-fold-shell -->
+
+  <!-- ==========================================================================
+       SECTION 3: UNIFIED DIGITAL MARKETPLACE CATALOG (CENTRAL SHOWCASE)
+       ========================================================================== -->
+  <section id="homeFeaturedSection" class="section marketplace-unified-catalog">
+    <div class="catalog-header-bar">
+      <div class="chb-left">
+        <div class="shm-badge"><span class="cyber-pulse-dot"></span> CHỢ TÀI NGUYÊN SỐ</div>
+        <h2 class="chb-title">Kho Sản Phẩm &amp; Bản Quyền Số</h2>
+        <p class="chb-desc">Tất cả Source Bot, Tài khoản và Tool MMO bàn giao tự động tức thì.</p>
+      </div>
+
+      <div class="chb-controls">
+        <div class="catalog-sort-wrap">
+          <select id="homeCatalogSortSelect" aria-label="Sắp xếp sản phẩm">
+            <option value="default">Sắp xếp: Mặc định</option>
+            <option value="price-asc">Giá: Thấp đến Cao</option>
+            <option value="price-desc">Giá: Cao đến Thấp</option>
+            <option value="name">Tên sản phẩm (A-Z)</option>
+          </select>
+        </div>
+        <div class="catalog-view-toggle" role="group" aria-label="Chế độ hiển thị">
+          <button type="button" class="btn-view-toggle active" id="viewModeGridBtn" title="Hiển thị dạng lưới (Grid)" aria-pressed="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+          </button>
+          <button type="button" class="btn-view-toggle" id="viewModeListBtn" title="Hiển thị dạng danh sách (List)" aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modern Category Filter Tabs -->
+    <div class="catalog-category-bar" id="homeCategoryFilters">
+      <button type="button" class="catalog-cat-pill active" data-home-cat="all">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+        <span>Tất Cả Sản Phẩm</span>
+      </button>
+      <button type="button" class="catalog-cat-pill" data-home-cat="ai-services" id="homeCatAiBtn" title="Xem 150+ Tài khoản AI, GG One, ChatGPT &amp; VPN" onclick="if (typeof window.openAiServicesModal === 'function') window.openAiServicesModal(); else if (typeof openAiServicesModal === 'function') openAiServicesModal();">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;color:#c084fc"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect></svg>
+        <span>Tài Khoản AI &amp; VPN <span style="font-size:10px;font-weight:700;color:#c084fc;background:rgba(168,85,247,0.18);padding:1px 5px;border-radius:8px;margin-left:4px">150+ GÓI</span></span>
+      </button>
+      <button type="button" class="catalog-cat-pill" data-home-cat="Source Bot">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M9 13v2"/><path d="M15 13v2"/></svg>
+        <span>Source Bot</span>
+      </button>
+      <button type="button" class="catalog-cat-pill" data-home-cat="Tool MMO">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+        <span>Tool MMO</span>
+      </button>
+      <button type="button" class="catalog-cat-pill" data-home-cat="Dame &amp; Via">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        <span>Dame &amp; Via</span>
+      </button>
+      <button type="button" class="catalog-cat-pill" data-home-cat="Dịch Vụ Khác">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        <span>Dịch Vụ Khác</span>
+      </button>
+    </div>
+
+    <!-- Products Grid Display Area -->
+    <div id="homeFeaturedGrid" class="products-grid home-featured-grid">
+      <div class="loading">Đang tải danh mục sản phẩm…</div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SECTION 4: TRANSPARENT SERVICE SLA & COMMITMENT STRIP
+       ========================================================================== -->
+  <section class="marketplace-trust-section">
+    <div class="market-trust-grid">
+      <div class="market-trust-card">
+        <div class="trust-icon-box text-cyan">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+        </div>
+        <h4>Bàn Giao Tự Động 100%</h4>
+        <p>Hệ thống tự động kích hoạt tài khoản, cấp key bản quyền và gửi link tải mã nguồn tức thì sau khi thanh toán.</p>
+      </div>
+      <div class="market-trust-card">
+        <div class="trust-icon-box text-green">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+        </div>
+        <h4>Bảo Hành 1 Đổi 1 Chu Đáo</h4>
+        <p>Cam kết chuẩn mô tả kỹ thuật. Hoàn tiền 100% số dư nếu dịch vụ gặp sự cố không thể khắc phục.</p>
+      </div>
+      <div class="market-trust-card">
+        <div class="trust-icon-box text-purple">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M12 8V4H8"/><path d="M9 13v2"/><path d="M15 13v2"/></svg>
+        </div>
+        <h4>Hỗ Trợ Kỹ Thuật 24/7</h4>
+        <p>Đội ngũ admin trực tiếp hỗ trợ qua Ultraviewer / Anydesk, đồng hành cấu hình và hướng dẫn vận hành từ A-Z.</p>
+      </div>
+      <div class="market-trust-card">
+        <div class="trust-icon-box text-amber">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect width="20" height="14" x="2" y="5" rx="2"/><line x1="12" y1="13" x2="12" y2="16"/><line x1="10.5" y1="14.5" x2="13.5" y2="14.5"/></svg>
+        </div>
+        <h4>Thanh Toán VietQR NAPAS 3s</h4>
+        <p>Quét mã QR chuyển khoản không cần chờ đợi. Tự động khớp lệnh giao dịch chuẩn xác trong 3-5 giây.</p>
+      </div>
+    </div>
+  </section>
+</div> <!-- /#storefrontView -->
+
+  <!-- =========================================================================
+       DEDICATED FULL-PAGE CUSTOMER DASHBOARD VIEW (Hybrid Premium)
+       ========================================================================= -->
+  <div id="customerDashboardView" class="dashboard-page-view hidden" aria-label="Bảng Điều Khiển Khách Hàng">
+    <div class="dash-layout">
+      <!-- Breadcrumb Bar -->
+      <nav class="dash-breadcrumb" aria-label="Đường dẫn trang">
+        <a href="javascript:void(0)" onclick="window.showStorefrontView && window.showStorefrontView()">Trang Chủ</a>
+        <span class="sep">/</span>
+        <span>Tài Khoản</span>
+        <span class="sep">/</span>
+        <span id="custDashCurrentBreadcrumb" class="current">Tổng Quan</span>
+      </nav>
+
+      <!-- Member Identity Hero Card (Glass Cyberpunk Header) -->
+      <div class="cust-hero-card">
+        <div class="cust-hero-left">
+          <div class="cust-avatar-wrap">
+            <div class="dash-avatar-circle" id="custDashAvatar">U</div>
+            <span class="cust-online-pulse" title="Trực tuyến 24/7"></span>
+          </div>
+          <div class="cust-hero-info">
+            <div class="cust-hero-name-row">
+              <h2 class="dash-uname" id="custDashUsername">Khách hàng</h2>
+              <span class="tier-tag tag-bronze" id="custDashRankBadge">Thành Viên</span>
+              <span class="role-pill role-admin hidden" id="custDashAdminBadge">Admin</span>
+            </div>
+            <div class="cust-hero-meta">
+              <span class="dash-uid" id="custDashUserId">Mã TK: #0</span>
+              <span class="cust-meta-sep">•</span>
+              <span class="cust-created-at" id="custDashCreatedAt">Thành viên NKhoi Shop</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cust-hero-right">
+          <div class="cust-wallet-capsule">
+            <div class="cwc-info">
+              <span class="cwc-label">SỐ DƯ KHẢ DỤNG</span>
+              <div class="cwc-val" id="custDashBalance">0đ</div>
+            </div>
+            <button type="button" class="btn btn-primary btn-sm cwc-topup-btn" onclick="openTopupModal()">
+              <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" style="width:13px;height:13px;display:inline-block;vertical-align:-1px;margin-right:4px"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg> Nạp 3s VietQR
+            </button>
+          </div>
+          <button type="button" class="btn btn-ghost btn-sm cust-back-store-btn" onclick="window.showStorefrontView && window.showStorefrontView()">
+            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:13px;height:13px;display:inline-block;vertical-align:-1px;margin-right:4px"><path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"/><path d="M2 7h20"/></svg> Cửa Hàng
+          </button>
+        </div>
+      </div>
+
+      <!-- Segmented Capsule Navigation Bar -->
+      <nav class="dash-capsule-nav" id="custDashNav" aria-label="Menu chức năng">
+        <button type="button" class="dash-capsule-item active" data-cust-tab="overview">
+          <span class="dash-capsule-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg>
+          </span>
+          <span>Tổng Quan</span>
+        </button>
+
+        <button type="button" class="dash-capsule-item" data-cust-tab="orders">
+          <span class="dash-capsule-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m16.5 9.4-9-5.19M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.29 7 12 12 20.71 7"/><line x1="12" y1="22" x2="12" y2="12"/></svg>
+          </span>
+          <span>Đơn Hàng &amp; Key</span>
+        </button>
+
+        <button type="button" class="dash-capsule-item" data-cust-tab="wallet">
+          <span class="dash-capsule-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect width="20" height="14" x="2" y="5" rx="2"/><line x1="12" y1="13" x2="12" y2="16"/><line x1="10.5" y1="14.5" x2="13.5" y2="14.5"/></svg>
+          </span>
+          <span>Ví &amp; Lịch Sử Nạp</span>
+        </button>
+
+        <button type="button" class="dash-capsule-item" data-cust-tab="affiliate">
+          <span class="dash-capsule-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </span>
+          <span id="dashTabAffLabel">Tiếp Thị (+7%)</span>
+        </button>
+
+        <button type="button" class="dash-capsule-item" data-cust-tab="vouchers">
+          <span class="dash-capsule-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2"/><path d="M13 17v2"/><path d="M13 11v2"/></svg>
+          </span>
+          <span>Mã Giảm Giá</span>
+        </button>
+
+        <button type="button" class="dash-capsule-item" data-cust-tab="security">
+          <span class="dash-capsule-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </span>
+          <span>Cài Đặt &amp; Bảo Mật</span>
+        </button>
+
+        <button type="button" class="dash-capsule-item" data-cust-tab="api">
+          <span class="dash-capsule-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </span>
+          <span>Tích Hợp API</span>
+        </button>
+
+        <button type="button" class="dash-capsule-item dash-nav-admin hidden" id="custDashAdminBtn" onclick="window.showAdminDashboard && window.showAdminDashboard('summary')">
+          <span class="dash-capsule-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </span>
+          <span>Bảng Quản Trị</span>
+        </button>
+
+        <button type="button" class="dash-capsule-item dash-capsule-logout" id="custDashLogoutBtn">
+          <span class="dash-capsule-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+          </span>
+          <span>Đăng Xuất</span>
+        </button>
+      </nav>
+
+      <!-- Dashboard Main Card Viewport -->
+      <main class="dash-main-card">
+        <div class="dash-content-topbar">
+          <div>
+            <h2 id="custDashTitle" class="dash-page-heading">Tổng Quan Tài Khoản</h2>
+            <p id="custDashSubtitle" class="dash-page-sub">Quản lý số dư, két bản quyền số và ưu đãi thành viên VIP</p>
+          </div>
+          <div class="dash-top-actions">
+            <button type="button" class="btn btn-ghost btn-sm" onclick="window.refreshCustDashboard && window.refreshCustDashboard()">
+              <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:13px;height:13px;display:inline-block;vertical-align:-1px;margin-right:4px"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg> Làm mới
+            </button>
+            <button type="button" class="btn btn-ghost btn-sm" onclick="window.showStorefrontView && window.showStorefrontView()">
+              <span>←</span> Về Cửa Hàng
+            </button>
+          </div>
+        </div>
+
+        <div id="custDashViewport" class="dash-viewport">
+          <div class="loading" style="padding:40px;text-align:center">Đang tải dữ liệu…</div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       DEDICATED FULL-PAGE ADMIN DASHBOARD VIEW (Hybrid Premium)
+       ========================================================================= -->
+  <div id="adminDashboardView" class="dashboard-page-view hidden" aria-label="Bảng Quản Trị Hệ Thống">
+    <div class="dash-layout">
+      <!-- Admin Topbar Strip -->
+      <div class="admin-topbar-strip">
+        <div class="admin-strip-left">
+          <span class="role-pill role-admin"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" style="width:13px;height:13px;display:inline-block;vertical-align:-2px;margin-right:4px"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> TỔNG QUẢN TRỊ NKHOI</span>
+          <span class="admin-live-tag"><span class="pulse-dot"></span> Hệ Thống Hoạt Động 24/7</span>
+        </div>
+        <div class="admin-strip-right">
+          <button type="button" class="btn btn-ghost btn-sm" onclick="window.showStorefrontView && window.showStorefrontView()">
+            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:13px;height:13px;display:inline-block;vertical-align:-1px;margin-right:4px"><path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"/><path d="M2 7h20"/></svg> Về Cửa Hàng
+          </button>
+          <button type="button" class="btn btn-ghost btn-sm" onclick="window.showCustomerDashboard && window.showCustomerDashboard('overview')">
+            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:13px;height:13px;display:inline-block;vertical-align:-1px;margin-right:4px"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg> Tài Khoản Của Tôi
+          </button>
+        </div>
+      </div>
+
+      <!-- Admin Layout Grid -->
+      <div class="dash-grid-wrap admin-grid-wrap">
+        <!-- Admin Sidebar -->
+        <aside class="dash-sidebar admin-sidebar" id="adminFullSidebar">
+          <div class="admin-sidebar-search-wrap">
+            <input type="text" id="adminSidebarSearch" class="admin-sidebar-search" placeholder="Tìm nhanh mục quản trị (Ctrl+K)...">
+          </div>
+          <div class="admin-sidebar-group-title">TỔNG QUAN &amp; BÁO CÁO</div>
+          <nav class="dash-sidebar-nav" id="adminFullNav">
+            <button type="button" class="dash-nav-item active" data-admin-tab="summary">
+              <span class="dash-nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></span>
+              <span>Chỉ Số &amp; Biểu Đồ</span>
+            </button>
+            <button type="button" class="dash-nav-item" data-admin-tab="leaderboard">
+              <span class="dash-nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.45 1-1 1H8c-.55 0-1 .45-1 1v1h10v-1c0-.55-.45-1-1-1h-1c-.55 0-1-.45-1-1v-2.34"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg></span>
+              <span>Bảng Xếp Hạng</span>
+            </button>
+
+            <div class="admin-sidebar-group-title">QUẢN LÝ BÁN HÀNG</div>
+            <button type="button" class="dash-nav-item" data-admin-tab="products">
+              <span class="dash-nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><path d="m16.5 9.4-9-5.19M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.29 7 12 12 20.71 7"/><line x1="12" y1="22" x2="12" y2="12"/></svg></span>
+              <span>Quản Lý Sản Phẩm</span>
+            </button>
+            <button type="button" class="dash-nav-item" data-admin-tab="orders">
+              <span class="dash-nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg></span>
+              <span>Đơn Hàng Kho Số</span>
+            </button>
+            <button type="button" class="dash-nav-item" data-admin-tab="ai-services">
+              <span class="dash-nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M9 13v2"/><path d="M15 13v2"/></svg></span>
+              <span>Kho Tài Khoản AI &amp; MXH</span>
+            </button>
+
+            <div class="admin-sidebar-group-title">DÒNG TIỀN &amp; DUYỆT</div>
+            <button type="button" class="dash-nav-item" data-admin-tab="topups">
+              <span class="dash-nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><circle cx="12" cy="12" r="10"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><line x1="12" y1="6" x2="12" y2="18"/></svg></span>
+              <span>Dòng Tiền &amp; Duyệt Nạp</span>
+              <span class="admin-sidebar-badge hidden" id="adminSidebarTopupBadge">0</span>
+            </button>
+            <button type="button" class="dash-nav-item" data-admin-tab="card">
+              <span class="dash-nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><rect width="20" height="14" x="2" y="5" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg></span>
+              <span>Đổi Thẻ Cào &amp; API Gạch Thẻ</span>
+            </button>
+            <button type="button" class="dash-nav-item" data-admin-tab="bank">
+              <span class="dash-nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><line x1="9" y1="22" x2="9" y2="12"/><line x1="15" y1="22" x2="15" y2="12"/></svg></span>
+              <span>Cài Đặt Ngân Hàng &amp; API VietQR</span>
+            </button>
+
+            <div class="admin-sidebar-group-title">NGƯỜI DÙNG &amp; WEB CON</div>
+            <button type="button" class="dash-nav-item" data-admin-tab="users">
+              <span class="dash-nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+              <span>Quản Lý Thành Viên</span>
+            </button>
+            <button type="button" class="dash-nav-item" data-admin-tab="child-panels">
+              <span class="dash-nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+              <span>Quản Lý Web Con &amp; Miền</span>
+            </button>
+            <button type="button" class="dash-nav-item" data-admin-tab="affiliate">
+              <span class="dash-nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" y1="8" x2="19" y2="14"/><line x1="22" y1="11" x2="16" y2="11"/></svg></span>
+              <span>Hoa Hồng Affiliate</span>
+            </button>
+            <button type="button" class="dash-nav-item" data-admin-tab="vouchers">
+              <span class="dash-nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg></span>
+              <span>Quản Lý Voucher</span>
+            </button>
+
+            <div class="admin-sidebar-group-title">TỰ ĐỘNG HÓA &amp; KẾT NỐI API</div>
+            <button type="button" class="dash-nav-item" data-admin-tab="bank">
+              <span class="dash-nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><line x1="9" y1="22" x2="9" y2="12"/><line x1="15" y1="22" x2="15" y2="12"/></svg></span>
+              <span>API Ngân Hàng (SePay VietQR)</span>
+            </button>
+            <button type="button" class="dash-nav-item" data-admin-tab="card">
+              <span class="dash-nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><rect width="20" height="14" x="2" y="5" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg></span>
+              <span>API Gạch Thẻ (TheSieuRe)</span>
+            </button>
+            <button type="button" class="dash-nav-item" data-admin-tab="subso1">
+              <span class="dash-nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
+              <span>API Buff MXH (Subso1)</span>
+            </button>
+            <button type="button" class="dash-nav-item" data-admin-tab="hupsms">
+              <span class="dash-nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></span>
+              <span>API Sim OTP (HupSMS)</span>
+            </button>
+            <button type="button" class="dash-nav-item" data-admin-tab="ai-services">
+              <span class="dash-nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M7 7h10M7 12h10M7 17h10"/></svg></span>
+              <span>API Kho Hàng (Canboso AI)</span>
+            </button>
+            <button type="button" class="dash-nav-item" data-admin-tab="settings">
+              <span class="dash-nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></span>
+              <span>Cài Đặt OTP &amp; Bot Telegram</span>
+            </button>
+            <button type="button" class="dash-nav-item" data-admin-tab="tele-broadcast">
+              <span class="dash-nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><path d="m3 11 18-5-5 18-4-7-9-6z"/></svg></span>
+              <span>Gửi Tin Bot Telegram</span>
+            </button>
+            <button type="button" class="dash-nav-item" data-admin-tab="branding">
+              <span class="dash-nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><circle cx="13.5" cy="6.5" r=".5"/><circle cx="17.5" cy="10.5" r=".5"/><circle cx="8.5" cy="7.5" r=".5"/><circle cx="6.5" cy="12.5" r=".5"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg></span>
+              <span>Tên Web &amp; Chữ Chạy Đầu Trang</span>
+            </button>
+          </nav>
+        </aside>
+
+        <!-- Admin Content Body -->
+        <div class="dash-main-content">
+          <div id="adminFullViewport" class="dash-viewport">
+            <div class="loading" style="padding:40px;text-align:center">Đang tải dữ liệu quản trị…</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       DEDICATED FULL-PAGE SETTINGS VIEW (Trang Cài Đặt Riêng Biệt - Không Đè Lên)
+       ========================================================================= -->
+  <div id="settingsPageView" class="dashboard-page-view hidden" aria-label="Trang Cài Đặt Hệ Thống & Tùy Chọn">
+    <div class="dash-layout">
+      <!-- Breadcrumb Bar -->
+      <nav class="dash-breadcrumb" aria-label="Đường dẫn trang">
+        <a href="javascript:void(0)" onclick="window.showStorefrontView && window.showStorefrontView()">Trang Chủ</a>
+        <span class="sep">/</span>
+        <span>Hệ Thống</span>
+        <span class="sep">/</span>
+        <span id="settingsBreadcrumbCur" class="current">Trải Nghiệm &amp; Giao Diện</span>
+      </nav>
+
+      <!-- Settings Header Card -->
+      <div class="cust-hero-card settings-hero-header">
+        <div class="cust-hero-left">
+          <div class="settings-topbar-icon" style="width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg, rgba(56, 189, 248, 0.2), rgba(99, 102, 241, 0.25));color:#38bdf8;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(56, 189, 248, 0.25);flex-shrink:0">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg>
+          </div>
+          <div class="cust-hero-info">
+            <div class="cust-hero-name-row">
+              <h2 class="dash-uname">Cài Đặt &amp; Tùy Chọn</h2>
+              <span class="tier-tag tier-gold" style="font-size:11px;font-weight:700">TRANG RIÊNG</span>
+            </div>
+            <div class="cust-hero-meta">
+              <span>Tùy biến trải nghiệm người dùng, thông tin liên hệ và bảo mật</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cust-hero-right">
+          <button type="button" class="btn btn-primary" onclick="window.showStorefrontView && window.showStorefrontView()" style="display:inline-flex;align-items:center;gap:6px;font-weight:700">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>
+            Về Gian Hàng
+          </button>
+        </div>
+      </div>
+
+      <!-- Navigation Capsule Tabs -->
+      <div class="dash-capsule-nav" id="settingsPageNav" style="margin:16px 0">
+        <button type="button" class="dash-capsule-item active" data-sp-tab="general">
+          <span class="dash-capsule-icon">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          </span>
+          <span>Trải Nghiệm &amp; Giao Diện</span>
+        </button>
+
+        <button type="button" class="dash-capsule-item" data-sp-tab="security">
+          <span class="dash-capsule-icon">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </span>
+          <span>Tài Khoản &amp; Bảo Mật</span>
+        </button>
+
+        <button type="button" class="dash-capsule-item hidden" id="spNavAdminBtn" data-sp-tab="admin" style="color:#f59e0b">
+          <span class="dash-capsule-icon">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </span>
+          <span>Quản Trị Hệ Thống</span>
+        </button>
+
+        <button type="button" class="dash-capsule-item hidden" id="spNavChildBtn" data-sp-tab="child" style="color:#a855f7">
+          <span class="dash-capsule-icon">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </span>
+          <span>Cấu Hình Web Con</span>
+        </button>
+      </div>
+
+      <!-- Settings Content Card -->
+      <div class="dash-main-card" id="settingsPageViewport" style="min-height:420px">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-about">
+        <a class="brand" href="/" aria-label="NKhoi MMO Shop">
+          <svg class="brand-logo-img" viewBox="0 0 252 56" width="160" height="38" fill="none" aria-label="NKhoi Shop" style="display:block;height:38px;width:auto">
+            <defs>
+              <linearGradient id="brandShieldGradFoot" x1="8" y1="4" x2="48" y2="52" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#38bdf8" />
+                <stop offset="50%" stop-color="#2563eb" />
+                <stop offset="100%" stop-color="#1d4ed8" />
+              </linearGradient>
+              <linearGradient id="brandTGradFoot" x1="16" y1="12" x2="40" y2="44" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#ffffff" />
+                <stop offset="100%" stop-color="#93c5fd" />
+              </linearGradient>
+            </defs>
+            <g transform="translate(4, 2)">
+              <path d="M26 3 L47 14 L47 38 L26 49 L5 38 L5 14 Z" fill="#0f172a" stroke="url(#brandShieldGradFoot)" stroke-width="2.2" stroke-linejoin="round" />
+              <path d="M26 7 L43 16.5 L43 35.5 L26 45 L9 35.5 L9 16.5 Z" fill="url(#brandShieldGradFoot)" fill-opacity="0.2" />
+              <path d="M16 37 V16.5 H21.2 L30.8 29.5 V16.5 H36 V37 H30.8 L21.2 24 V37 Z" fill="url(#brandTGradFoot)" />
+              <circle cx="26" cy="11" r="2.2" fill="#38bdf8" />
+            </g>
+            <g transform="translate(64, 13)">
+              <text x="0" y="21" font-family="system-ui, -apple-system, 'Be Vietnam Pro', 'Inter', sans-serif" font-size="22" font-weight="900" letter-spacing="1.5">
+                <tspan class="logo-trnn-text" fill="#ffffff">NG</tspan><tspan class="logo-kaz-text" fill="#38bdf8">KHOI</tspan>
+              </text>
+              <text x="1" y="34" font-family="system-ui, -apple-system, 'Be Vietnam Pro', 'Inter', sans-serif" font-size="8.5" font-weight="700" letter-spacing="2.8" class="logo-sub-text" fill="#94a3b8">
+                DIGITAL MMO SHOP
+              </text>
+            </g>
+          </svg>
+        </a>
+        <p>Kho chia sẻ và chuyển giao Source Code, Tool MMO Tự Động Hóa &amp; Dịch Vụ Số uy tín hàng đầu. Hệ thống nạp ví VietQR Napas 24/7 tự động chuẩn xác.</p>
+        <div style="margin-top:12px;font-size:12px;color:#94a3b8">
+          <span>Cam kết: <b>Minh bạch - Bảo mật - Hỗ trợ tận tâm 1-1</b></span>
+        </div>
+      </div>
+      <div class="footer-column">
+        <h3>Chính Sách &amp; Điều Khoản</h3>
+        <p><a href="/chinh-sach-bao-mat">1. Chính sách bảo mật</a></p>
+        <p><a href="/dieu-khoan-su-dung">2. Điều khoản sử dụng</a></p>
+        <p><a href="/chinh-sach-tai-khoan">3. Chính sách tài khoản &amp; An toàn</a></p>
+        <p><a href="/chinh-sach-hoan-tien">4. Chính sách hoàn tiền &amp; Bảo hành</a></p>
+      </div>
+      <div class="footer-column">
+        <h3>Giao Dịch &amp; Dịch Vụ</h3>
+        <p><a href="/chinh-sach-thanh-toan">5. Chính sách thanh toán</a></p>
+        <p><a href="/chinh-sach-nap-tien">6. Quy định nạp tiền VietQR</a></p>
+        <p><a href="/chinh-sach-giao-hang">7. Cung cấp sản phẩm &amp; Dịch vụ</a></p>
+        <p><a href="/bang-gia" id="footerPricingLink">Bảng giá dịch vụ &amp; Cấp bậc</a></p>
+        <p><a href="/lien-he">8. Trung tâm hỗ trợ &amp; Liên hệ</a></p>
+      </div>
+      <div class="footer-column">
+        <h3>Hỗ Trợ &amp; Đối Soát</h3>
+        <p>Hotline / SMS: <a href="sms:0900000000">0799.901.767</a></p>
+        <p>Zalo hỗ trợ: <a href="https://zalo.me/0900000000" target="_blank" rel="noopener noreferrer">0995.833.619</a></p>
+        <p>Telegram: <a href="https://t.me/NKHOI" target="_blank" rel="noopener noreferrer">@NKHOI</a></p>
+        <p>Bot thông báo: <a href="https://t.me/nkhoi_shop_bot" target="_blank" rel="noopener noreferrer">@nkhoi_shop_bot</a></p>
+        <p>Hỗ trợ kỹ thuật: <strong>Ultraviewer / Anydesk 24/7</strong></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 NGKHOI · Source Code, Tool MMO &amp; Dịch Vụ Kỹ Thuật Số. All rights reserved.</span>
+      <span class="footer-status"><i></i> Hệ thống chính sách phiên bản v2026.10</span>
+    </div>
+  </footer>
+</main>
+
+
+<!-- Hidden Templates for Pricing Modal Dialog -->
+<div id="pricingModalPanelsCache" style="display: none;" aria-hidden="true">
+<!-- TAB 1: CẤP BẬC THÀNH VIÊN & CHIẾT KHẤU -->
+    <div class="pricing-tab-panel active" id="pricingPanelTiers">
+      <div class="pricing-tiers-grid">
+        <!-- VIP 1 -->
+        <div class="pricing-tier-card tier-vip1">
+          <div class="pt-head">
+            <span class="pt-badge">KHỞI TẠO</span>
+            <h3 class="pt-title">Hạng VIP 1</h3>
+            <p class="pt-desc">Thành viên mới tạo nick trải nghiệm hệ sinh thái dịch vụ.</p>
+            <div class="pt-price-box">
+              <span class="pt-currency">Nạp Tích Lũy</span>
+              <b class="pt-amount">0đ – 500k</b>
+              <span class="pt-sub">Ưu đãi nạp: <b>0%</b></span>
+            </div>
+          </div>
+          <ul class="pt-features">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span>Áp dụng giá gốc niêm yết</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span>Nạp tiền VietQR tự động 24/7</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span>Mua tài nguyên số tức thì</span></li>
+          </ul>
+          <div class="pt-foot">
+            <button type="button" class="btn btn-ghost pt-btn" onclick="openTopupModal(100000)">
+              <span>Nạp Trải Nghiệm</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- VIP 2 -->
+        <div class="pricing-tier-card tier-vip2">
+          <div class="pt-head">
+            <span class="pt-badge">+0.5% ƯU ĐÃI</span>
+            <h3 class="pt-title">Hạng VIP 2</h3>
+            <p class="pt-desc">Bắt đầu tích lũy để nhận thêm số dư cộng thẳng vào ví.</p>
+            <div class="pt-price-box">
+              <span class="pt-currency">Nạp Tích Lũy</span>
+              <b class="pt-amount">500k – 1.000k</b>
+              <span class="pt-sub">Ưu đãi nạp: <b style="color:#38bdf8">+0.5% tiền ví</b></span>
+            </div>
+          </div>
+          <ul class="pt-features">
+            <li class="highlight"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span><b>Tặng +0.5%</b> mọi lần nạp</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span>Nạp 500k nhận 502.500đ</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span>Ưu tiên xử lý đơn hàng</span></li>
+          </ul>
+          <div class="pt-foot">
+            <button type="button" class="btn btn-primary pt-btn" onclick="openTopupModal(500000)">
+              <span>Nâng Hạng VIP 2</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- VIP 3 -->
+        <div class="pricing-tier-card tier-vip3">
+          <div class="pt-head">
+            <span class="pt-badge">+1.0% ƯU ĐÃI</span>
+            <h3 class="pt-title">Hạng VIP 3</h3>
+            <p class="pt-desc">Dành cho khách hàng thân thiết thường xuyên sử dụng.</p>
+            <div class="pt-price-box">
+              <span class="pt-currency">Nạp Tích Lũy</span>
+              <b class="pt-amount">1.000k – 1.500k</b>
+              <span class="pt-sub">Ưu đãi nạp: <b style="color:#4ade80">+1.0% tiền ví</b></span>
+            </div>
+          </div>
+          <ul class="pt-features">
+            <li class="highlight"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span><b>Tặng +1.0%</b> mọi lần nạp</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span>Nạp 1M nhận 1.010.000đ</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span>Tốc độ hoàn tất Buff cao hơn</span></li>
+          </ul>
+          <div class="pt-foot">
+            <button type="button" class="btn btn-primary pt-btn" onclick="openTopupModal(1000000)">
+              <span>Nâng Hạng VIP 3</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- VIP 4 -->
+        <div class="pricing-tier-card tier-vip4">
+          <div class="pt-head">
+            <span class="pt-badge">+1.5% ƯU ĐÃI</span>
+            <h3 class="pt-title">Hạng VIP 4</h3>
+            <p class="pt-desc">Gia tăng lợi nhuận cho người bán lẻ và cày dịch vụ MXH.</p>
+            <div class="pt-price-box">
+              <span class="pt-currency">Nạp Tích Lũy</span>
+              <b class="pt-amount">1.500k – 2.000k</b>
+              <span class="pt-sub">Ưu đãi nạp: <b style="color:#facc15">+1.5% tiền ví</b></span>
+            </div>
+          </div>
+          <ul class="pt-features">
+            <li class="highlight"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span><b>Tặng +1.5%</b> mọi lần nạp</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span>Nạp 1.5M nhận 1.522.500đ</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span>Cấp mã API kết nối nhanh</span></li>
+          </ul>
+          <div class="pt-foot">
+            <button type="button" class="btn btn-primary pt-btn" onclick="openTopupModal(1500000)">
+              <span>Nâng Hạng VIP 4</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- VIP 5 -->
+        <div class="pricing-tier-card tier-vip5">
+          <div class="pt-head">
+            <span class="pt-badge">+2.0% ƯU ĐÃI</span>
+            <h3 class="pt-title">Hạng VIP 5</h3>
+            <p class="pt-desc">Tiết kiệm đáng kể cho các đơn hàng quy mô vừa.</p>
+            <div class="pt-price-box">
+              <span class="pt-currency">Nạp Tích Lũy</span>
+              <b class="pt-amount">2.000k – 2.500k</b>
+              <span class="pt-sub">Ưu đãi nạp: <b style="color:#fb923c">+2.0% tiền ví</b></span>
+            </div>
+          </div>
+          <ul class="pt-features">
+            <li class="highlight"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span><b>Tặng +2.0%</b> mọi lần nạp</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span>Nạp 2M nhận 2.040.000đ</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span>Hỗ trợ tra soát đối chiếu đơn</span></li>
+          </ul>
+          <div class="pt-foot">
+            <button type="button" class="btn btn-primary pt-btn" onclick="openTopupModal(2000000)">
+              <span>Nâng Hạng VIP 5</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- VIP 6 -->
+        <div class="pricing-tier-card tier-vip6">
+          <div class="pt-head">
+            <span class="pt-badge">+2.5% ƯU ĐÃI</span>
+            <h3 class="pt-title">Hạng VIP 6</h3>
+            <p class="pt-desc">Cấp bậc chuyên nghiệp cho chủ shop MMO &amp; dịch vụ.</p>
+            <div class="pt-price-box">
+              <span class="pt-currency">Nạp Tích Lũy</span>
+              <b class="pt-amount">2.500k – 3.000k</b>
+              <span class="pt-sub">Ưu đãi nạp: <b style="color:#c084fc">+2.5% tiền ví</b></span>
+            </div>
+          </div>
+          <ul class="pt-features">
+            <li class="highlight"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span><b>Tặng +2.5%</b> mọi lần nạp</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span>Nạp 2.5M nhận 2.562.500đ</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span>Máy chủ chạy luồng tốc độ cao</span></li>
+          </ul>
+          <div class="pt-foot">
+            <button type="button" class="btn btn-primary pt-btn" onclick="openTopupModal(2500000)">
+              <span>Nâng Hạng VIP 6</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- VIP 7 -->
+        <div class="pricing-tier-card tier-vip7">
+          <div class="pt-head">
+            <span class="pt-badge">+3.0% ƯU ĐÃI</span>
+            <h3 class="pt-title">Hạng VIP 7</h3>
+            <p class="pt-desc">Chiết khấu sâu, thích hợp chạy chiến dịch số lượng lớn.</p>
+            <div class="pt-price-box">
+              <span class="pt-currency">Nạp Tích Lũy</span>
+              <b class="pt-amount">3.000k – 3.800k</b>
+              <span class="pt-sub">Ưu đãi nạp: <b style="color:#f472b6">+3.0% tiền ví</b></span>
+            </div>
+          </div>
+          <ul class="pt-features">
+            <li class="highlight"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span><b>Tặng +3.0%</b> mọi lần nạp</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span>Nạp 3M nhận 3.090.000đ</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span>Thuê Web Con ưu đãi giá rẻ</span></li>
+          </ul>
+          <div class="pt-foot">
+            <button type="button" class="btn btn-primary pt-btn" onclick="openTopupModal(3000000)">
+              <span>Nâng Hạng VIP 7</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- VIP 8 -->
+        <div class="pricing-tier-card tier-vip8">
+          <div class="pt-head">
+            <span class="pt-badge">+3.5% ƯU ĐÃI</span>
+            <h3 class="pt-title">Hạng VIP 8</h3>
+            <p class="pt-desc">Đại lý phân phối cấp cao với quyền lợi ưu đãi vượt trội.</p>
+            <div class="pt-price-box">
+              <span class="pt-currency">Nạp Tích Lũy</span>
+              <b class="pt-amount">3.800k – 4.500k</b>
+              <span class="pt-sub">Ưu đãi nạp: <b style="color:#fb7185">+3.5% tiền ví</b></span>
+            </div>
+          </div>
+          <ul class="pt-features">
+            <li class="highlight"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span><b>Tặng +3.5%</b> mọi lần nạp</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span>Nạp 3.8M nhận 3.933.000đ</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span>Hỗ trợ tích hợp kỹ thuật 1-1</span></li>
+          </ul>
+          <div class="pt-foot">
+            <button type="button" class="btn btn-primary pt-btn" onclick="openTopupModal(3800000)">
+              <span>Nâng Hạng VIP 8</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- VIP 9 -->
+        <div class="pricing-tier-card tier-vip9">
+          <div class="pt-head">
+            <span class="pt-badge">+4.0% ƯU ĐÃI</span>
+            <h3 class="pt-title">Hạng VIP 9</h3>
+            <p class="pt-desc">Sát ngưỡng VIP Prime với mức chiết khấu cực cao.</p>
+            <div class="pt-price-box">
+              <span class="pt-currency">Nạp Tích Lũy</span>
+              <b class="pt-amount">4.500k – 5.000k</b>
+              <span class="pt-sub">Ưu đãi nạp: <b style="color:#a78bfa">+4.0% tiền ví</b></span>
+            </div>
+          </div>
+          <ul class="pt-features">
+            <li class="highlight"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span><b>Tặng +4.0%</b> mọi lần nạp</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span>Nạp 4.5M nhận 4.680.000đ</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span>Đường truyền ưu tiên cao nhất</span></li>
+          </ul>
+          <div class="pt-foot">
+            <button type="button" class="btn btn-primary pt-btn" onclick="openTopupModal(4500000)">
+              <span>Nâng Hạng VIP 9</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- VIP Prime -->
+        <div class="pricing-tier-card tier-prime featured">
+          <div class="pt-ribbon">VIP NHẤT</div>
+          <div class="pt-head">
+            <span class="pt-badge">+4.5% CAO NHẤT</span>
+            <h3 class="pt-title">Hạng VIP Prime</h3>
+            <p class="pt-desc">Đẳng cấp tối thượng, đối tác chiến lược toàn diện.</p>
+            <div class="pt-price-box">
+              <span class="pt-currency">Nạp Tích Lũy</span>
+              <b class="pt-amount">Từ 5.000.000đ</b>
+              <span class="pt-sub">Ưu đãi nạp: <b style="color:#fef08a">+4.5% CAO NHẤT SÀN</b></span>
+            </div>
+          </div>
+          <ul class="pt-features">
+            <li class="highlight"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span><b>Tặng +4.5% vĩnh viễn</b> mọi lần nạp</span></li>
+            <li class="highlight"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span>Nạp 5M nhận <b>5.225.000đ</b> vào ví</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span>Hỗ trợ kỹ thuật 1-1 đặc quyền 24/7</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span>Tối đa quyền lợi API &amp; Web con</span></li>
+          </ul>
+          <div class="pt-foot">
+            <button type="button" class="btn btn-primary pt-btn glow" onclick="openTopupModal(5000000)">
+              <span>Lên Hạng VIP Prime</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+<!-- TAB 3: PHẦN MỀM & SẢN PHẨM SỐ -->
+    <div class="pricing-tab-panel" id="pricingPanelProducts">
+      <div class="pricing-products-grid">
+        <!-- Card 1: Source Bot Zalo -->
+        <div class="pricing-product-card">
+          <div class="pp-badge pp-badge-purple">FULL SOURCE CODE</div>
+          <div class="pp-icon-wrap" style="color:#c084fc;background:rgba(168,85,247,0.15)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:26px;height:26px"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M9 13v2"/><path d="M15 13v2"/></svg>
+          </div>
+          <h4 class="pp-name">Source Bot Zalo Quản Nhóm Tự Động</h4>
+          <p class="pp-desc">Source code hoàn chỉnh JavaScript / Python, bot tự động duyệt mem, lọc link rác, mini game và tương tác thông minh 24/7.</p>
+          <div class="pp-price-row">
+            <span class="pp-price">599.000đ</span>
+            <span class="pp-tag">Vĩnh viễn</span>
+          </div>
+          <ul class="pp-specs">
+            <li><span>Ngôn ngữ:</span> <b>JavaScript (Node.js)</b></li>
+            <li><span>Cập nhật:</span> <b>Miễn phí trọn đời</b></li>
+            <li><span>Cài đặt:</span> <b>Hỗ trợ Ultraviewer 1-1</b></li>
+          </ul>
+          <button type="button" class="btn btn-primary pp-btn" onclick="openStoreAppModal()">
+            <span>Mua Ngay</span>
+          </button>
+        </div>
+
+        <!-- Card 2: Tool Auto Tạo Video Từ Prompt -->
+        <div class="pricing-product-card">
+          <div class="pp-badge pp-badge-green">TOOL MMO PC</div>
+          <div class="pp-icon-wrap" style="color:#4ade80;background:rgba(34,197,94,0.15)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:26px;height:26px"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </div>
+          <h4 class="pp-name">Tool Auto Tạo Video Từ Prompt</h4>
+          <p class="pp-desc">Tool Tạo Video Từ Prompt Có Giọng Nói AI, dùng cho máy tính PC. Tạo hàng loạt video ngắn TikTok, Reels tự động.</p>
+          <div class="pp-price-row">
+            <span class="pp-price">50.000đ</span>
+            <span class="pp-tag">Trọn gói</span>
+          </div>
+          <ul class="pp-specs">
+            <li><span>Nền tảng:</span> <b>Máy tính PC (Windows)</b></li>
+            <li><span>Tính năng:</span> <b>Tạo video &amp; giọng nói AI</b></li>
+            <li><span>Bàn giao:</span> <b>Link tải tự động 24/7</b></li>
+          </ul>
+          <button type="button" class="btn btn-primary pp-btn" onclick="openStoreAppModal('Tool MMO')">
+            <span>Mua Ngay</span>
+          </button>
+        </div>
+
+        <!-- Card 3: Gen Acc Free Fire OB55 -->
+        <div class="pricing-product-card pp-highlight">
+          <div class="pp-badge pp-badge-cyan">MMO GAMING</div>
+          <div class="pp-icon-wrap" style="color:#38bdf8;background:rgba(56,189,248,0.15)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:26px;height:26px"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+          </div>
+          <h4 class="pp-name">Gen Acc Free Fire OB55</h4>
+          <p class="pp-desc">Tập lệnh tự động hóa tạo hàng loạt tài khoản khách Free Fire OB55, fake device, IP đa luồng và proxy chống chặn.</p>
+          <div class="pp-price-row">
+            <span class="pp-price">59.000đ</span>
+            <span class="pp-tag">Trọn gói</span>
+          </div>
+          <ul class="pp-specs">
+            <li><span>Phiên bản:</span> <b>Free Fire OB55</b></li>
+            <li><span>Cơ chế:</span> <b>Đa luồng + Proxy</b></li>
+            <li><span>Đầu ra:</span> <b>Xuất tệp JSON tự động</b></li>
+          </ul>
+          <button type="button" class="btn btn-primary pp-btn" onclick="openStoreAppModal('Tool MMO')">
+            <span>Mua Ngay</span>
+          </button>
+        </div>
+
+        <!-- Card 4: Tool Dame MXH & Ting Ting -->
+        <div class="pricing-product-card">
+          <div class="pp-badge pp-badge-amber">TOOL &amp; TÚT MMO</div>
+          <div class="pp-icon-wrap" style="color:#fbbf24;background:rgba(245,158,11,0.15)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:26px;height:26px"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <h4 class="pp-name">Tool Dame MXH Kèm Ting Ting</h4>
+          <p class="pp-desc">Bộ công cụ dame bản quyền Facebook, TikTok hiệu quả cao, báo ting ting tức thì khi thành công, dễ sử dụng cho người mới.</p>
+          <div class="pp-price-row">
+            <span class="pp-price">60.000đ - 150.000đ</span>
+            <span class="pp-tag">Trọn gói</span>
+          </div>
+          <ul class="pp-specs">
+            <li><span>Nền tảng:</span> <b>Facebook &amp; TikTok</b></li>
+            <li><span>Tút cập nhật:</span> <b>Liên tục theo thuật toán</b></li>
+            <li><span>Bàn giao:</span> <b>Link tải &amp; Key tức thì</b></li>
+          </ul>
+          <button type="button" class="btn btn-primary pp-btn" onclick="openStoreAppModal()">
+            <span>Xem Chi Tiết</span>
+          </button>
+        </div>
+      </div>
+    </div>
+<!-- TAB 4: THUÊ WEB CON & TÊN MIỀN RIÊNG -->
+    <div class="pricing-tab-panel" id="pricingPanelChildPanel">
+      <div class="pricing-childpanel-wrap">
+        <div class="pricing-cp-cards">
+          <!-- Gói Tháng -->
+          <div class="pricing-cp-card">
+            <div class="pcp-badge">THANH TOÁN HÀNG THÁNG</div>
+            <h4 class="pcp-title">Web Con Riêng Biệt - Gói Tháng</h4>
+            <p class="pcp-desc">Sở hữu website kinh doanh dịch vụ MMO &amp; Buff MXH hoàn toàn tự động mang thương hiệu cá nhân của bạn.</p>
+            <div class="pcp-price-box">
+              <del style="font-size:15px;color:#94a3b8;font-weight:700;margin-right:8px">70.000đ</del>
+              <b class="pcp-price">60.000đ</b>
+              <span class="pcp-period">/ tháng</span>
+            </div>
+            <ul class="pcp-features">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span>Tùy ý gắn <b>tên miền riêng</b> của bạn (.com, .vn, .net...)</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span>Thay đổi <b>Logo, tên thương hiệu, hotline, zalo, telegram</b></span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span>Tự do <b>chỉnh % lãi chênh lệch giá</b> (lãi về ví 100%)</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span>Tích hợp quét mã <b>VietQR ngân hàng của chính bạn</b></span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span>Đồng bộ 100% kho tài nguyên &amp; máy chủ buff 24/7</span></li>
+            </ul>
+            <button type="button" class="btn btn-primary pcp-btn" id="pricingCpMonthBtn" onclick="closeModal(); openChildPanelModal();">
+              <span>Đăng Ký Thuê Web (60K)</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+
+          <!-- Gói Năm (Tiết Kiệm) -->
+          <div class="pricing-cp-card pcp-featured">
+            <div class="pcp-ribbon">TIẾT KIỆM 2 THÁNG</div>
+            <div class="pcp-badge pcp-badge-gold">GÓI TRỌN NĂM ƯU ĐÃI</div>
+            <h4 class="pcp-title">Web Con Riêng Biệt - Gói 1 Năm</h4>
+            <p class="pcp-desc">Giải pháp dài hạn tối ưu nhất để xây dựng hệ thống đại lý kinh doanh MMO chuyên nghiệp.</p>
+            <div class="pcp-price-box">
+              <b class="pcp-price">600.000đ</b>
+              <span class="pcp-period">/ năm (Tặng 2 tháng miễn phí)</span>
+            </div>
+            <ul class="pcp-features">
+              <li class="highlight"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span><b>Tiết kiệm 120.000đ</b> so với gia hạn từng tháng</span></li>
+              <li class="highlight"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span>Miễn phí hỗ trợ cài đặt Cloudflare Nameserver &amp; SSL</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span>Đầy đủ tính năng quản trị khách hàng, doanh thu, đơn hàng</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span>Nâng cấp hạng Đại Lý miễn phí trên web mẹ</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span>Hỗ trợ kỹ thuật ưu tiên 1-1 trọn đời dịch vụ</span></li>
+            </ul>
+            <button type="button" class="btn btn-primary pcp-btn glow" id="pricingCpYearBtn" onclick="closeModal(); openChildPanelModal();">
+              <span>Đăng Ký Thuê 1 Năm (600K)</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+</div>
+
+<!-- Universal Modal Dialog -->
+<div id="modal" class="modal hidden">
+  <div class="modal-backdrop" data-close="1"></div>
+  <div class="modal-box">
+    <button class="modal-close" data-close="1" title="Đóng">×</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<!-- SoundCloud Mini Music Player -->
+<div id="sclMiniPlayer" class="scl-mini-player" aria-label="Nhạc nền SoundCloud">
+  <button id="sclToggleBtn" class="scl-pill-btn" type="button" title="Mở Trình Phát Nhạc SoundCloud">
+    <span class="scl-disc-icon" id="sclDisc">
+      <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:20px;height:20px"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="6" stroke-dasharray="2 2"/></svg>
+    </span>
+    <div class="scl-pill-info">
+      <span class="scl-pill-title" id="sclPillTitle">Nhạc SoundCloud</span>
+      <span class="scl-pill-sub" id="sclPillSub">Bấm để nghe</span>
+    </div>
+    <span class="scl-play-mini-icon" id="sclMiniPlayIcon">
+      <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor" style="width:12px;height:12px"><polygon points="6 4 18 12 6 20 6 4"/></svg>
+    </span>
+  </button>
+
+  <div id="sclPlayerBox" class="scl-player-box hidden">
+    <!-- Frosted glass ambient background glows -->
+    <div class="scl-glass-ambient"></div>
+
+    <!-- Header -->
+    <div class="scl-box-head">
+      <div class="scl-head-title">
+        <span class="scl-badge">SOUNDCLOUD</span>
+        <b>Music Player</b>
+      </div>
+      <button type="button" id="sclCloseBoxBtn" class="scl-box-close" title="Thu nhỏ">
+        <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:13px;height:13px"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+
+    <!-- Hero Now-Playing Glass Card -->
+    <div class="scl-hero-card">
+      <div class="scl-hero-cover-wrap">
+        <img id="sclArtwork" src="/zalo-icon.webp" alt="Cover" class="scl-cover-img" onerror="this.src='/zalo-icon.webp'">
+        <div class="scl-wave-bars" id="sclWaveBars" title="Đang phát">
+          <span class="wb-1"></span>
+          <span class="wb-2"></span>
+          <span class="wb-3"></span>
+          <span class="wb-4"></span>
+          <span class="wb-5"></span>
+        </div>
+      </div>
+
+      <div class="scl-hero-meta">
+        <b id="sclTrackTitle" class="scl-title-text">Chưa chọn bài hát</b>
+        <span id="sclTrackArtist" class="scl-artist-text">SoundCloud Stream</span>
+      </div>
+
+      <!-- Scrubber Bar -->
+      <div class="scl-progress-wrap">
+        <input type="range" id="sclProgressBar" min="0" max="100" value="0" class="scl-range">
+        <div class="scl-time-row">
+          <span id="sclCurrentTime">00:00</span>
+          <span id="sclDuration">00:00</span>
+        </div>
+      </div>
+
+      <!-- Controls -->
+      <div class="scl-controls-row">
+        <button type="button" id="sclPrevBtn" class="scl-ctrl-btn" title="Bài trước">
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor" style="width:14px;height:14px"><polygon points="19 20 9 12 19 4 19 20"/><line x1="5" y1="19" x2="5" y2="5" stroke="currentColor" stroke-width="2"/></svg>
+        </button>
+        <button type="button" id="sclPlayBtn" class="scl-play-btn" title="Phát / Dừng">
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px"><polygon points="6 4 18 12 6 20 6 4"/></svg>
+        </button>
+        <button type="button" id="sclNextBtn" class="scl-ctrl-btn" title="Bài tiếp">
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor" style="width:14px;height:14px"><polygon points="5 4 15 12 5 20 5 4"/><line x1="19" y1="5" x2="19" y2="19" stroke="currentColor" stroke-width="2"/></svg>
+        </button>
+        <div class="scl-volume-wrap">
+          <span class="scl-vol-icon">
+            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:13px;height:13px"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+          </span>
+          <input type="range" id="sclVolumeBar" min="0" max="1" step="0.05" value="0.8" class="scl-vol-range" title="Âm lượng">
+        </div>
+      </div>
+    </div>
+
+    <!-- Quick Genre Chips -->
+    <div class="scl-tags-scroll">
+      <button type="button" class="scl-tag-chip active" data-query="chill lofi viet">
+        <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg>
+        <span>Lofi Chill</span>
+      </button>
+      <button type="button" class="scl-tag-chip" data-query="remix bass boost viet">
+        <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+        <span>Remix Bass</span>
+      </button>
+      <button type="button" class="scl-tag-chip" data-query="tiktok trend viet nam">
+        <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+        <span>TikTok Hit</span>
+      </button>
+      <button type="button" class="scl-tag-chip" data-query="acoustic viet nam">
+        <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+        <span>Acoustic</span>
+      </button>
+      <button type="button" class="scl-tag-chip" data-query="rap viet underground">
+        <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg>
+        <span>Rap Việt</span>
+      </button>
+    </div>
+
+    <!-- Search Bar -->
+    <div class="scl-search-row">
+      <input type="text" id="sclSearchInput" placeholder="Tìm nhạc (lofi, chill, edm, remix...)" autocomplete="off">
+      <button type="button" id="sclSearchBtn" class="scl-search-btn">Tìm</button>
+    </div>
+
+    <!-- Scrollable Vertical Playlist -->
+    <div class="scl-playlist-wrap">
+      <div class="scl-playlist-head">
+        <span>Danh sách bài hát</span>
+        <span id="sclPlaylistCount" class="text-accent">0 bài</span>
+      </div>
+      <div id="sclPlaylist" class="scl-playlist-items">
+        <div class="loading" style="padding:15px;font-size:11px">Đang tải nhạc…</div>
+      </div>
+    </div>
+  </div>
+
+  <audio id="sclAudio" preload="none"></audio>
+</div>
+
+<!-- Multi-Channel Floating Support Widget -->
+<aside class="multi-support-widget" id="multiSupportWidget" aria-label="Trung tâm hỗ trợ đa kênh">
+  <!-- Popup Menu Panel -->
+  <div class="support-menu-panel" id="supportMenuPanel" aria-hidden="true">
+    <div class="smp-header">
+      <div class="smp-header-status">
+        <span class="smp-online-dot"></span>
+        <span class="smp-status-text">Đang trực tuyến 24/7</span>
+      </div>
+      <button type="button" class="smp-close-btn" id="smpCloseBtn" title="Đóng bảng hỗ trợ" aria-label="Đóng">&times;</button>
+    </div>
+    <div class="smp-title-box">
+      <h4 class="smp-title">Hỗ Trợ Khách Hàng</h4>
+      <p class="smp-desc">Chọn kênh liên hệ tiện lợi nhất, phản hồi trong 1-3 phút:</p>
+    </div>
+    <div class="smp-channel-list">
+      <!-- 1. Live Chat trên Web -->
+      <button type="button" class="smp-channel-item smp-channel-livechat" id="smpLiveChatBtn">
+        <div class="smp-channel-icon smp-icon-chat">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:22px;height:22px;display:block"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        </div>
+        <div class="smp-channel-info">
+          <div class="smp-channel-name">
+            <span>Chat Live Web</span>
+            <span class="smp-badge smp-badge-live">Trực tiếp</span>
+          </div>
+          <span class="smp-channel-desc" id="smpLiveChatDesc">Nhắn tin ngay trên web</span>
+        </div>
+        <svg class="smp-channel-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+
+      <!-- 2. Zalo -->
+      <a href="https://zalo.me/0900000000" target="_blank" rel="noopener noreferrer" class="smp-channel-item smp-channel-zalo" id="smpZaloLink">
+        <div class="smp-channel-icon smp-icon-zalo">
+          <img src="/zalo-icon.webp" alt="Zalo" class="zalo-img" style="width:24px;height:24px;border-radius:6px;object-fit:cover;display:block">
+        </div>
+        <div class="smp-channel-info">
+          <div class="smp-channel-name">
+            <span>Chat Zalo</span>
+            <span class="smp-badge smp-badge-zalo">Kỹ thuật</span>
+          </div>
+          <span class="smp-channel-desc" id="smpZaloDesc">0995.833.619</span>
+        </div>
+        <svg class="smp-channel-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      </a>
+
+      <!-- 3. Telegram -->
+      <a href="https://t.me/NKHOI" target="_blank" rel="noopener noreferrer" class="smp-channel-item smp-channel-tele" id="smpTeleLink">
+        <div class="smp-channel-icon smp-icon-tele">
+          <svg class="tele-svg" viewBox="0 0 24 24" fill="currentColor" style="width:22px;height:22px;display:block"><path d="m20.665 3.717-17.73 6.837c-1.21.486-1.203 1.161-.222 1.462l4.552 1.42 10.532-6.645c.498-.303.953-.14.579.192l-8.533 7.701h-.002l-.313 4.693c.46 0 .663-.211.921-.46l2.211-2.15 4.599 3.397c.847.467 1.457.227 1.668-.785l3.019-14.228c.309-1.239-.473-1.8-1.28-1.434z"/></svg>
+        </div>
+        <div class="smp-channel-info">
+          <div class="smp-channel-name">
+            <span>Chat Telegram</span>
+            <span class="smp-badge smp-badge-tele">CSKH</span>
+          </div>
+          <span class="smp-channel-desc" id="smpTeleDesc">@NKHOI</span>
+        </div>
+        <svg class="smp-channel-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      </a>
+    </div>
+    <div class="smp-footer">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:12px;height:12px;display:inline-block;vertical-align:-1px;margin-right:4px"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Cam kết bảo mật • Hỗ trợ nhiệt tình</span>
+    </div>
+  </div>
+
+  <!-- Main Floating Toggle Button -->
+  <button type="button" class="support-toggle-btn" id="supportToggleBtn" aria-label="Mở kênh hỗ trợ">
+    <span class="stb-pulse"></span>
+    <span class="stb-online-dot"></span>
+    <span class="stb-icon-open">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="width:26px;height:26px;display:block">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+      </svg>
+    </span>
+    <span class="stb-icon-close">&times;</span>
+    <span class="stb-tooltip">Hỗ trợ 24/7</span>
+  </button>
+</aside>
+
+<!-- Floating Cart Button -->
+<button type="button" class="floating-cart-btn" id="floatingCartBtn" aria-label="Mở giỏ hàng" title="Xem Giỏ Hàng Mua Sắm" style="display:none">
+  <span class="fcb-icon">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="width:22px;height:22px">
+      <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+    </svg>
+  </span>
+  <span id="floatingCartBadge" class="fcb-badge" style="display:none">0</span>
+</button>
+
+<!-- =========================================================================
+     APPLE DYNAMIC ISLAND FLOATING DOCK (THANH DOCK VIÊN THUỐC NỔI CAO CẤP)
+     ========================================================================= -->
+<!-- Inline Script điều khiển Popover Thêm & Tab Chức Năng Động (Hiệu ứng mở và đóng mượt mà) -->
+<script>
+var _dmpCloseTimer = null;
+var _dockDynamicCloseTimer = null;
+var _currentDynamicClickHandler = null;
+
+function toggleDockMorePopover(forceState) {
+  var popover = document.getElementById('dockMorePopover');
+  var overlay = document.getElementById('dockMoreOverlay');
+  var moreBtn = document.getElementById('dockMoreBtn');
+  if (!popover) return;
+
+  var isVisible = !popover.classList.contains('hidden') && !popover.classList.contains('is-closing');
+  var show = typeof forceState === 'boolean' ? forceState : !isVisible;
+
+  if (show) {
+    if (_dmpCloseTimer) {
+      clearTimeout(_dmpCloseTimer);
+      _dmpCloseTimer = null;
+    }
+    if (overlay) {
+      overlay.classList.remove('hidden', 'is-closing');
+    }
+    popover.classList.remove('hidden', 'is-closing');
+    if (moreBtn) moreBtn.classList.add('is-popover-open');
+  } else {
+    if (popover.classList.contains('hidden') || popover.classList.contains('is-closing')) return;
+    if (_dmpCloseTimer) clearTimeout(_dmpCloseTimer);
+    if (overlay) overlay.classList.add('is-closing');
+    popover.classList.add('is-closing');
+    if (moreBtn) moreBtn.classList.remove('is-popover-open');
+
+    _dmpCloseTimer = setTimeout(function() {
+      popover.classList.remove('is-closing');
+      popover.classList.add('hidden');
+      if (overlay) {
+        overlay.classList.remove('is-closing');
+        overlay.classList.add('hidden');
+      }
+      _dmpCloseTimer = null;
+    }, 180);
+  }
+}
+window.toggleDockMorePopover = toggleDockMorePopover;
+
+function setDockDynamicFeature(opts) {
+  if (!opts) return;
+  var dynamicBtn = document.getElementById('dockDynamicBtn');
+  var iconWrap = document.getElementById('dockDynamicIconWrap');
+  var labelEl = document.getElementById('dockDynamicLabel');
+  if (!dynamicBtn) return;
+
+  if (_dockDynamicCloseTimer) {
+    clearTimeout(_dockDynamicCloseTimer);
+    _dockDynamicCloseTimer = null;
+  }
+
+  if (iconWrap && opts.icon) iconWrap.innerHTML = opts.icon;
+  if (labelEl && opts.label) labelEl.textContent = opts.label;
+  if (opts.title) dynamicBtn.title = opts.title;
+
+  dynamicBtn.classList.remove('hidden', 'is-closing');
+  dynamicBtn.classList.add('is-entering', 'is-active');
+
+  // Bỏ active của các nút khác trên dock
+  document.querySelectorAll('#dynamicIslandDock .dock-item:not(#dockDynamicBtn)').forEach(function(el) {
+    el.classList.remove('is-active');
+  });
+
+  _currentDynamicClickHandler = typeof opts.onClick === 'function' ? opts.onClick : null;
+  dynamicBtn.onclick = function(e) {
+    e.preventDefault();
+    e.stopPropagation();
+    if (_currentDynamicClickHandler) {
+      _currentDynamicClickHandler();
+    } else {
+      // Mặc định bấm vào nút đang mở sẽ thoát/đóng
+      if (typeof closeModal === 'function') closeModal();
+    }
+  };
+}
+
+function clearDockDynamicFeature() {
+  var dynamicBtn = document.getElementById('dockDynamicBtn');
+  if (!dynamicBtn || dynamicBtn.classList.contains('hidden') || dynamicBtn.classList.contains('is-closing')) return;
+
+  if (_dockDynamicCloseTimer) clearTimeout(_dockDynamicCloseTimer);
+  dynamicBtn.classList.remove('is-entering', 'is-active');
+  dynamicBtn.classList.add('is-closing');
+
+  _dockDynamicCloseTimer = setTimeout(function() {
+    dynamicBtn.classList.remove('is-closing');
+    dynamicBtn.classList.add('hidden');
+    _dockDynamicCloseTimer = null;
+    _currentDynamicClickHandler = null;
+  }, 200);
+}
+
+window.setDockDynamicFeature = setDockDynamicFeature;
+window.clearDockDynamicFeature = clearDockDynamicFeature;
+</script>
+
+<!-- Overlay khi mở menu gợi ý Thêm (click ra ngoài để đóng) -->
+<div id="dockMoreOverlay" class="dock-more-overlay hidden" onclick="toggleDockMorePopover(false)"></div>
+
+<nav id="dynamicIslandDock" class="dynamic-island-dock" aria-label="Điều Hướng Nhanh NKHOI">
+  <!-- Bảng Gợi Ý Nhanh cho nút Thêm (Nạp tiền, Cài đặt, Zalo, Web Con, Proxy) -->
+  <div id="dockMorePopover" class="dock-more-popover hidden" role="menu" aria-label="Menu Tiện Ích Gợi Ý Nhanh">
+    <div class="dmp-header">
+      <div class="dmp-header-title">
+        <span class="dmp-badge-dot"></span>
+        <span>GỢI Ý TIỆN ÍCH NHANH</span>
+      </div>
+      <button type="button" class="dmp-close-btn" id="dmpCloseBtn" aria-label="Đóng bảng gợi ý" onclick="toggleDockMorePopover(false)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" style="width:14px;height:14px"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+
+    <div class="dmp-list">
+      <!-- 1. Nạp tiền -->
+      <button type="button" class="dmp-item" id="dmpTopupBtn" title="Nạp tiền VietQR Napas 3 giây" onclick="toggleDockMorePopover(false); if (typeof setDockDynamicFeature === 'function') setDockDynamicFeature({ id: 'topup', label: 'Nạp Tiền', icon: '<svg viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'currentColor\' stroke-width=\'2.2\'><rect width=\'20\' height=\'14\' x=\'2\' y=\'5\' rx=\'2\'/><line x1=\'12\' y1=\'13\' x2=\'12\' y2=\'16\'/><line x1=\'10.5\' y1=\'14.5\' x2=\'13.5\' y2=\'14.5\'/></svg>' }); if (typeof openTopupModal === 'function') openTopupModal(100000, false, 'vietqr');">
+        <div class="dmp-icon-box dmp-icon-topup">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="14" x="2" y="5" rx="2"/><line x1="12" y1="13" x2="12" y2="16"/><line x1="10.5" y1="14.5" x2="13.5" y2="14.5"/></svg>
+        </div>
+        <div class="dmp-text">
+          <span class="dmp-title">Nạp Tiền <span class="dmp-tag green">3 GIÂY</span></span>
+          <span class="dmp-sub">VietQR Napas 24/7 tự động</span>
+        </div>
+        <svg class="dmp-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+
+      <!-- 2. Cài đặt -->
+      <button type="button" class="dmp-item" id="dmpSettingsBtn" title="Cài đặt tài khoản &amp; bảo mật" onclick="toggleDockMorePopover(false); if (typeof setDockDynamicFeature === 'function') setDockDynamicFeature({ id: 'settings', label: 'Cài Đặt', icon: '<svg viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'currentColor\' stroke-width=\'2.2\'><path d=\'M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z\'/><circle cx=\'12\' cy=\'12\' r=\'3\'/></svg>' }); if (typeof closeModal === 'function') closeModal(); if (typeof window.openSettingsApp === 'function') { window.openSettingsApp(); } else if (typeof window.showCustomerDashboard === 'function') { window.showCustomerDashboard('security'); }">
+        <div class="dmp-icon-box dmp-icon-settings">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg>
+        </div>
+        <div class="dmp-text">
+          <span class="dmp-title">Cài Đặt</span>
+          <span class="dmp-sub">Cấu hình Shop &amp; tài khoản</span>
+        </div>
+        <svg class="dmp-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+
+      <!-- Telegram CSKH & Bot -->
+      <a href="https://t.me/NKHOI" target="_blank" rel="noopener noreferrer" class="dmp-item" id="dmpTeleBtn" title="Hỗ trợ CSKH Telegram 24/7 &amp; Bot Thông Báo" onclick="toggleDockMorePopover(false)" style="text-decoration:none">
+        <div class="dmp-icon-box dmp-icon-tele" style="background:rgba(34,158,217,0.18);color:#229ed9;display:flex;align-items:center;justify-content:center">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="m20.665 3.717-17.73 6.837c-1.21.486-1.203 1.161-.222 1.462l4.552 1.42 10.532-6.645c.498-.303.953-.14.579.192l-8.533 7.701h-.002l-.313 4.693c.46 0 .663-.211.921-.46l2.211-2.15 4.599 3.397c.847.467 1.457.227 1.668-.785l3.019-14.228c.309-1.239-.473-1.8-1.28-1.434z"/></svg>
+        </div>
+        <div class="dmp-text">
+          <span class="dmp-title">Telegram <span class="dmp-tag cyan">HỖ TRỢ 24/7</span></span>
+          <span class="dmp-sub">Chat CSKH @NKHOI &amp; Bot thông báo</span>
+        </div>
+        <svg class="dmp-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      </a>
+
+      <!-- 3. Thuê Bot -->
+      <a href="/thuebot" class="dmp-item" id="dmpBotBtn" title="Thuê &amp; Vận Hành Bot Zalo Cloud AI" onclick="toggleDockMorePopover(false)" style="text-decoration:none">
+        <div class="dmp-icon-box dmp-icon-bot" style="background:rgba(168,85,247,0.18);color:#c084fc">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M9 13v2"/><path d="M15 13v2"/></svg>
+        </div>
+        <div class="dmp-text">
+          <span class="dmp-title">Thuê Bot <span class="dmp-tag purple">CLOUD AI</span></span>
+          <span class="dmp-sub">Quét QR, tự động quản lý nhóm 24/7</span>
+        </div>
+        <svg class="dmp-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      </a>
+
+      <!-- 4. Acc Zalo (Thuê SIM Tạo Nick & Kho Tài Khoản) -->
+      <button type="button" class="dmp-item" id="dmpAccZaloBtn" title="Acc Zalo &amp; Thuê SIM OTP Tạo Nick" onclick="toggleDockMorePopover(false); if (typeof setDockDynamicFeature === 'function') setDockDynamicFeature({ id: 'acczalo', label: 'Acc Zalo', icon: '<img src=\'/zalo-icon.webp\' alt=\'Zalo\' style=\'width:16px;height:16px;border-radius:4px;object-fit:cover;display:inline-block\'>' }); if (typeof openZaloRentalModal === 'function') { openZaloRentalModal(); } else { var b = document.getElementById('mDrawerOtpBtn'); if (b) b.click(); }">
+        <div class="dmp-icon-box dmp-icon-zalo" style="background:rgba(0,104,255,0.18);display:flex;align-items:center;justify-content:center">
+          <img src="/zalo-icon.webp" alt="Zalo" style="width:20px;height:20px;border-radius:5px;object-fit:cover;display:block">
+        </div>
+        <div class="dmp-text">
+          <span class="dmp-title">Acc Zalo <span class="dmp-tag cyan">SIM OTP · NICK</span></span>
+          <span class="dmp-sub">Thuê SIM tạo Acc Zalo &amp; kho nick</span>
+        </div>
+        <svg class="dmp-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+
+      <!-- 6. Web Con -->
+      <button type="button" class="dmp-item" id="dmpWebConBtn" title="Thuê Web Con Riêng Đại Lý MMO" onclick="toggleDockMorePopover(false); if (typeof setDockDynamicFeature === 'function') setDockDynamicFeature({ id: 'webcon', label: 'Web Con', icon: '<svg viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'currentColor\' stroke-width=\'2.2\'><circle cx=\'12\' cy=\'12\' r=\'10\'/><line x1=\'2\' y1=\'12\' x2=\'22\' y2=\'12\'/><path d=\'M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z\'/></svg>' }); if (typeof window.openChildPanelModal === 'function') { window.openChildPanelModal(); } else if (typeof openChildPanelModal === 'function') { openChildPanelModal(); } else { var b = document.getElementById('childPanelNavBtn'); if (b) b.click(); }">
+        <div class="dmp-icon-box dmp-icon-webcon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        </div>
+        <div class="dmp-text">
+          <span class="dmp-title">Web Con <span class="dmp-tag cyan">60K/TH</span></span>
+          <span class="dmp-sub">Thuê web MMO riêng tự động</span>
+        </div>
+        <svg class="dmp-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+
+      <!-- 5. Proxy -->
+      <button type="button" class="dmp-item" id="dmpProxyBtn" title="Proxy Sạch IPv4 &amp; 4G Xoay MMO" onclick="toggleDockMorePopover(false); if (typeof setDockDynamicFeature === 'function') setDockDynamicFeature({ id: 'proxy', label: 'Proxy', icon: '<svg viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'currentColor\' stroke-width=\'2.2\'><circle cx=\'12\' cy=\'12\' r=\'10\'/><path d=\'M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20\'/><path d=\'M2 12h20\'/></svg>' }); if (typeof openProxyApp === 'function') { openProxyApp(); } else { var b = document.getElementById('topProxyNavBtn'); if (b) b.click(); }">
+        <div class="dmp-icon-box dmp-icon-proxy">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+        </div>
+        <div class="dmp-text">
+          <span class="dmp-title">Proxy <span class="dmp-tag amber">IPv4/4G</span></span>
+          <span class="dmp-sub">Proxy sạch tĩnh &amp; 4G xoay tự động</span>
+        </div>
+        <svg class="dmp-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+
+      <!-- 7. Tài Khoản AI, GG & VPN -->
+      <button type="button" class="dmp-item" id="dmpAiServicesBtn" title="Kho Tài Khoản AI, GG &amp; VPN" onclick="toggleDockMorePopover(false); if (typeof setDockDynamicFeature === 'function') setDockDynamicFeature({ id: 'aiservices', label: 'Tài Khoản AI', icon: '<svg viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'currentColor\' stroke-width=\'2.2\'><rect x=\'3\' y=\'3\' width=\'7\' height=\'7\' rx=\'1.5\'></rect><rect x=\'14\' y=\'3\' width=\'7\' height=\'7\' rx=\'1.5\'></rect><rect x=\'14\' y=\'14\' width=\'7\' height=\'7\' rx=\'1.5\'></rect><rect x=\'3\' y=\'14\' width=\'7\' height=\'7\' rx=\'1.5\'></rect></svg>' }); if (typeof window.openAiServicesModal === 'function') window.openAiServicesModal(); else if (typeof openAiServicesModal === 'function') openAiServicesModal();">
+        <div class="dmp-icon-box dmp-icon-ai" style="background:rgba(168,85,247,0.18);color:#c084fc">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect></svg>
+        </div>
+        <div class="dmp-text">
+          <span class="dmp-title">Tài Khoản AI &amp; VPN <span class="dmp-tag purple">150+ GÓI</span></span>
+          <span class="dmp-sub">Gemini, GG One, ChatGPT, VPN</span>
+        </div>
+        <svg class="dmp-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+    </div>
+
+    <!-- Footer: Xem tất cả danh bạ tiện ích -->
+    <div class="dmp-footer">
+      <button type="button" class="dmp-all-btn" id="dmpAllBtn" title="Xem tất cả danh mục tiện ích" onclick="toggleDockMorePopover(false); if (typeof window.openMobileNavDrawer === 'function') window.openMobileNavDrawer();">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+        <span>Xem tất cả danh mục tiện ích &rarr;</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="dock-capsule">
+    <!-- 1. Trang Chủ -->
+    <button type="button" class="dock-item is-active" id="dockHomeBtn" data-dock="home" title="Trang Chủ">
+      <span class="dock-icon-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      </span>
+      <span class="dock-label">Trang Chủ</span>
+    </button>
+
+    <!-- 2. Chợ Số -->
+    <button type="button" class="dock-item" id="dockMarketBtn" data-dock="market" title="Chợ Sản Phẩm Số">
+      <span class="dock-icon-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+      </span>
+      <span class="dock-label">Chợ Số</span>
+    </button>
+
+    <!-- 3. Hồ Sơ (Center Hero Capsule Button) -->
+    <button type="button" class="dock-item dock-hero-item" id="dockProfileBtn" data-dock="profile" title="Hồ Sơ &amp; Tài Khoản">
+      <span class="dock-hero-glow" aria-hidden="true"></span>
+      <span class="dock-hero-inner">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      </span>
+      <span class="dock-label dock-hero-label">Hồ Sơ</span>
+    </button>
+
+    <!-- 4. Buff MXH -->
+    <button type="button" class="dock-item" id="dockBuffBtn" data-dock="buff" title="Buff Tương Tác MXH Đa Nền Tảng">
+      <span class="dock-icon-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+      </span>
+      <span class="dock-label">Buff MXH</span>
+    </button>
+
+    <!-- Dynamic Item: Chức năng được chọn từ "...", hiển thị cạnh Buff MXH và "..." kế bên -->
+    <button type="button" class="dock-item dock-dynamic-item hidden" id="dockDynamicBtn" data-dock="dynamic-feature" title="Chức năng đang mở">
+      <span class="dock-icon-wrap" id="dockDynamicIconWrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/></svg>
+      </span>
+      <span class="dock-label" id="dockDynamicLabel">Chức năng</span>
+    </button>
+
+    <!-- 5. Menu Mở Rộng / Tiện Ích (Thêm) -->
+    <button type="button" class="dock-item" id="dockMoreBtn" data-dock="more" title="Menu Gợi Ý &amp; Tiện Ích Đầy Đủ" onclick="event.preventDefault(); event.stopPropagation(); toggleDockMorePopover();">
+      <span class="dock-icon-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/><circle cx="5" cy="12" r="1.5"/></svg>
+      </span>
+      <span class="dock-label">Thêm</span>
+    </button>
+  </div>
+</nav>
+
+<!-- Compatibility hook container (hidden) for existing legacy listeners -->
+<div id="radialArcNav" style="display:none !important;" aria-hidden="true">
+  <div id="arcSatellites"></div>
+  <button id="arcNavTrigger"></button>
+</div>
+<div id="arcNavOverlay" class="hidden" style="display:none !important;" aria-hidden="true"></div>
+
+<!-- Bottom navigation removed as requested; hidden hooks preserved for JS compatibility -->
+<div id="mobile-bottom-nav" style="display:none !important;" aria-hidden="true">
+  <button type="button" id="mNavHome"></button>
+  <button type="button" id="mNavProducts"></button>
+  <button type="button" id="mNavOrdersBtn"></button>
+  <button type="button" id="profileNavBtn"></button>
+  <a href="/thuebot" id="mNavThueBot"></a>
+  <button type="button" id="mNavSubso1"></button>
+  <button type="button" id="mNavZalo"></button>
+  <button type="button" id="mNavTopup"></button>
+</div>
+
+<div id="toast-container" class="toast-container"></div>
+
+<script src="/i18n.js?v=20261115-scratch-v4"></script>
+<script src="/widgets.js?v=20261115-scratch-v4"></script>
+<script src="/charts.js?v=20261115-sync-logo-v1"></script>
+<script src="/omnisearch.js?v=20261201-v2"></script>
+<script src="/app.js?v=20261207-ngkhoi-v3" defer></script>
+<script src="/admin.js?v=20261201-v2" defer></script>
+
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6616c7e89c6ff82',t:'MTc5NjYyNDQxOQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6616c7e89c6ff82',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

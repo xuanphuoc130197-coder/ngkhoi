@@ -1,0 +1,321 @@
+{
+  "ok": true,
+  "services": [
+    {
+      "id": 65,
+      "name": "Datacenter Dùng Riêng",
+      "category": "static",
+      "price": 8000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 9,
+      "name": "FPT",
+      "category": "static",
+      "price": 2500,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 11,
+      "name": "Proxy 4G Vinaphone",
+      "category": "static",
+      "price": 5000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 8,
+      "name": "Viettel",
+      "category": "static",
+      "price": 2500,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 61,
+      "name": "Random 3 Mạng - 15 Giây",
+      "category": "rotating",
+      "price": 20000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 10,
+      "name": "VNPT",
+      "category": "static",
+      "price": 2500,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 63,
+      "name": "FPT - 15 Giây",
+      "category": "rotating",
+      "price": 20000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 62,
+      "name": "Viettel - 15 Giây",
+      "category": "rotating",
+      "price": 20000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 64,
+      "name": "VNPT - 15 Giây",
+      "category": "rotating",
+      "price": 20000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 37,
+      "name": "Xoay 4G Viettel - 4 Phút",
+      "category": "rotating",
+      "price": 13000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 38,
+      "name": "Xoay 4G Vinaphone - 4 Phút",
+      "category": "rotating",
+      "price": 13000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 39,
+      "name": "Xoay 4G Vinaphone - 2 Phút",
+      "category": "rotating",
+      "price": 16000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 14,
+      "name": "Xoay Châu Âu - 1 Phút",
+      "category": "rotating",
+      "price": 20000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 13,
+      "name": "Xoay Châu Âu - 2 Phút",
+      "category": "rotating",
+      "price": 15000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 12,
+      "name": "Xoay Châu Âu - 4 Phút",
+      "category": "rotating",
+      "price": 10000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 32,
+      "name": "Xoay FPT - 1 Phút",
+      "category": "rotating",
+      "price": 16000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 31,
+      "name": "Xoay FPT - 2 Phút",
+      "category": "rotating",
+      "price": 13000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 30,
+      "name": "Xoay FPT - 4 Phút",
+      "category": "rotating",
+      "price": 10000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 21,
+      "name": "Xoay USA - 1 Phút",
+      "category": "rotating",
+      "price": 36000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 20,
+      "name": "Xoay USA - 2 Phút",
+      "category": "rotating",
+      "price": 29000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 19,
+      "name": "Xoay USA - 4 Phút",
+      "category": "rotating",
+      "price": 23000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 57,
+      "name": "Xoay Viettel - 1 Phút",
+      "category": "rotating",
+      "price": 16000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 56,
+      "name": "Xoay Viettel - 2 Phút",
+      "category": "rotating",
+      "price": 13000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 55,
+      "name": "Xoay Viettel - 4 Phút",
+      "category": "rotating",
+      "price": 10000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 60,
+      "name": "Xoay VNPT - 1 Phút",
+      "category": "rotating",
+      "price": 16000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 59,
+      "name": "Xoay VNPT - 2 Phút",
+      "category": "rotating",
+      "price": 13000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 58,
+      "name": "Xoay VNPT - 4 Phút",
+      "category": "rotating",
+      "price": 10000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 46,
+      "name": "Xoay 4G VN - 1 Phút",
+      "category": "rotating",
+      "price": 16000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 45,
+      "name": "Xoay 4G VN - 2 Phút",
+      "category": "rotating",
+      "price": 13000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 44,
+      "name": "Xoay 4G VN - 4 Phút",
+      "category": "rotating",
+      "price": 10000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 24,
+      "name": "Xoay Datacenter USA - 1 Phút",
+      "category": "rotating",
+      "price": 23000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 23,
+      "name": "Xoay Datacenter USA - 2 Phút",
+      "category": "rotating",
+      "price": 18000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 22,
+      "name": "Xoay Datacenter USA - 4 Phút",
+      "category": "rotating",
+      "price": 13000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 35,
+      "name": "Xoay Datacenter VN - 1 Phút",
+      "category": "rotating",
+      "price": 13000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 34,
+      "name": "Xoay Datacenter VN - 2 Phút",
+      "category": "rotating",
+      "price": 10000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 33,
+      "name": "Xoay Datacenter VN - 4 Phút",
+      "category": "rotating",
+      "price": 6500,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 28,
+      "name": "Xoay IPv6 USA - 1 Phút",
+      "category": "rotating",
+      "price": 10000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 27,
+      "name": "Xoay IPv6 USA - 2 Phút",
+      "category": "rotating",
+      "price": 6500,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 26,
+      "name": "Xoay IPv6 USA - 4 Phút",
+      "category": "rotating",
+      "price": 5000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 53,
+      "name": "Xoay IPv6 VN - 1 Phút",
+      "category": "rotating",
+      "price": 10000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 52,
+      "name": "Xoay IPv6 VN - 2 Phút",
+      "category": "rotating",
+      "price": 6500,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 51,
+      "name": "Xoay IPv6 VN - 4 Phút",
+      "category": "rotating",
+      "price": 5000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 17,
+      "name": "Xoay Random Quốc gia - 1 Phút",
+      "category": "rotating",
+      "price": 20000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 16,
+      "name": "Xoay Random Quốc gia - 2 Phút",
+      "category": "rotating",
+      "price": 15000,
+      "unitLabel": "ngày"
+    },
+    {
+      "id": 15,
+      "name": "Xoay Random Quốc gia - 4 Phút",
+      "category": "rotating",
+      "price": 10000,
+      "unitLabel": "ngày"
+    }
+  ],
+  "hasApiKey": true
+}

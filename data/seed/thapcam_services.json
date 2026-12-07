@@ -1,0 +1,66 @@
+{
+  "success": true,
+  "services": [
+    {
+      "id": "372",
+      "name": "VIP 1",
+      "badge": "Siêu Tốc",
+      "service_type": "add_member",
+      "price": 1500,
+      "min": 50,
+      "max": 10000,
+      "description": "Thành viên thật, tụt lại bảo hành · Lên nhanh"
+    },
+    {
+      "id": "1994",
+      "name": "VIP 2",
+      "badge": "Đề Xuất",
+      "service_type": "add_member",
+      "price": 3000,
+      "min": 50,
+      "max": 10000,
+      "description": "Thành viên thật, tụt lại bảo hành · Lên nhanh , Đề Xuất , Top Bán Chạy"
+    },
+    {
+      "id": "1995",
+      "name": "VIP 3",
+      "badge": "Bán Chạy",
+      "service_type": "add_member",
+      "price": 4500,
+      "min": 50,
+      "max": 10000,
+      "description": "Thành viên thật, tụt lại bảo hành · Lên nhanh , VIP BÁN CHẠY · Ưu Tiên"
+    },
+    {
+      "id": "1890",
+      "name": "VIP 4",
+      "badge": "Thủ Công",
+      "service_type": "add_member",
+      "price": 6000,
+      "min": 50,
+      "max": 10000,
+      "description": "Thành viên thật bấm tay , tụt lại bảo hành · Lên từ từ , ƯU TIÊN"
+    },
+    {
+      "id": "1996",
+      "name": "VIP 7",
+      "badge": "Tệp Nam",
+      "service_type": "add_member",
+      "price": 7500,
+      "min": 50,
+      "max": 10000,
+      "description": "Tệp toàn nam , tụt lại bảo hành · Lên nhanh"
+    },
+    {
+      "id": "1997",
+      "name": "VIP 8",
+      "badge": "Tệp Nữ",
+      "service_type": "add_member",
+      "price": 7500,
+      "min": 50,
+      "max": 10000,
+      "description": "Tệp toàn Nữ, tụt lại bảo hành · Lên nhanh , có thể tăng đơn"
+    }
+  ],
+  "hasKey": true
+}
