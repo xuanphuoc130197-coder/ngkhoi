@@ -13,19 +13,6 @@
     "image": "/zalo-icon.webp"
   },
   {
-    "id": 23,
-    "name": "Già Bái Thiến LGBT",
-    "category": "ALBUM 18",
-    "description": "BÁI THIẾN LGBT",
-    "price": 13000,
-    "original_price": 0,
-    "stock": -1,
-    "allow_note": 0,
-    "note_prompt": "",
-    "note_required": 1,
-    "image": "/uploads/img_1792763960334_r801x3.jpg"
-  },
-  {
     "id": 22,
     "name": "Đào Via FB",
     "category": "Via",
