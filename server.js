@@ -609,8 +609,11 @@ async function handleApi(req, res, pathname, urlObj) {
     const u = requireAuth(req, res); if (!u) return;
     const body = await readBody(req);
     const svList = Array.isArray(SEEDS.hupsms) ? SEEDS.hupsms : (SEEDS.hupsms.services || []);
-    const sv = svList.find(s => String(s.id) === String(body.serviceId)) || svList[0] || { name: 'Zalo OTP', price: 65000 };
-    const price = Number(sv.price || sv.sell_price || 65000);
+    const sv = svList.find(s => String(s.id) === String(body.serviceId)) || svList[0] || { name: 'Zalo OTP', price: 25000 };
+    const carrierDeltaMap = { VIETTEL: 6000, VINAPHONE: 4000, MOBIFONE: 2000, VIETNAMOBILE: -2000 };
+    const cKey = String(body.carrier || '').toUpperCase();
+    const basePrice = Number(sv.price || sv.sell_price || 25000);
+    const price = Math.max(5000, basePrice + (carrierDeltaMap[cKey] || 0));
     if (u.balance < price) return sendJson(res, 400, { error: 'Số dư không đủ để thuê số OTP.' });
     u.balance -= price;
     u.total_spent = (u.total_spent || 0) + price;

@@ -3233,8 +3233,11 @@
     }
 
     function renderRentNewView(area) {
-      const curService = services.find(s => String(s.id) === String(selectedServiceId)) || services[0] || { price: 20000, name: 'Zalo 2', receiver: '8500, 7539' };
-      const price = curService.price || 20000;
+      const curService = services.find(s => String(s.id) === String(selectedServiceId)) || services[0] || { price: 25000, name: 'Zalo 3', receiver: '8500, 7539' };
+      const carrierDeltaMap = { all: 0, viettel: 6000, vinaphone: 4000, mobifone: 2000, vietnamobile: -2000 };
+      const basePrice = curService.price || 25000;
+      const carrierDelta = carrierDeltaMap[selectedCarrier] || 0;
+      const price = Math.max(5000, basePrice + carrierDelta);
       const canAfford = Boolean(currentUser && currentUser.balance >= price);
 
       area.innerHTML = `
@@ -3274,15 +3277,15 @@
             </label>
             <div class="zalo-carrier-chips">
               ${[
-                { id: 'all', name: 'Ngẫu nhiên (Tất cả mạng)' },
-                { id: 'viettel', name: 'Viettel' },
-                { id: 'vinaphone', name: 'Vinaphone' },
-                { id: 'mobifone', name: 'Mobifone' },
-                { id: 'vietnamobile', name: 'Vietnamobile' }
+                { id: 'all', name: 'Ngẫu nhiên', feeText: money(basePrice) },
+                { id: 'viettel', name: 'Viettel', feeText: money(basePrice + 6000) },
+                { id: 'vinaphone', name: 'Vinaphone', feeText: money(basePrice + 4000) },
+                { id: 'mobifone', name: 'Mobifone', feeText: money(basePrice + 2000) },
+                { id: 'vietnamobile', name: 'Vietnamobile', feeText: money(Math.max(5000, basePrice - 2000)) }
               ].map(c => `
                 <button type="button" class="zalo-carrier-chip ${selectedCarrier === c.id ? 'active' : ''}" data-carrier="${c.id}">
                   <span class="carrier-dot carrier-dot-${c.id}"></span>
-                  <span>${c.name}</span>
+                  <span>${c.name} <b style="opacity:0.85;font-size:11.5px">(${c.feeText})</b></span>
                   ${selectedCarrier === c.id ? '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" style="margin-left:4px"><polyline points="20 6 9 17 4 12"/></svg>' : ''}
                 </button>
               `).join('')}

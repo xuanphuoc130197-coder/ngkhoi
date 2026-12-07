@@ -2,74 +2,50 @@
   "services": [
     {
       "id": 8,
-      "name": "Zalo 1",
+      "name": "Zalo 1 (SIM VIP)",
       "receiver": "8500, 7539",
       "carrier": "Gửi đến: 8500, 7539",
-      "price": 81000,
-      "original_price": 63000,
-      "description": "Gửi tin nhắn xác thực tới đầu số 8500, 7539 · Nhận mã OTP tự động",
+      "price": 55000,
+      "original_price": 70000,
+      "description": "SIM vật lý ưu tiên tỉ lệ về mã cao nhất · Gửi tới 8500, 7539 · Nhận OTP siêu tốc",
       "timeoutMinutes": 10,
-      "available_networks": [
-        "VIETTEL",
-        "MOBIFONE",
-        "VINAPHONE",
-        "VIETNAMOBILE",
-        "GMOBILE"
-      ],
+      "available_networks": ["VIETTEL", "MOBIFONE", "VINAPHONE", "VIETNAMOBILE"],
       "available": true
     },
     {
       "id": 9,
-      "name": "Zalo 2",
+      "name": "Zalo 2 (Phổ Biến)",
       "receiver": "8500, 7539",
       "carrier": "Gửi đến: 8500, 7539",
-      "price": 33000,
-      "original_price": 25000,
+      "price": 32000,
+      "original_price": 45000,
       "description": "Gửi tin nhắn xác thực tới đầu số 8500, 7539 · Nhận mã OTP tự động",
       "timeoutMinutes": 10,
-      "available_networks": [
-        "VIETTEL",
-        "MOBIFONE",
-        "VINAPHONE",
-        "VIETNAMOBILE",
-        "GMOBILE"
-      ],
+      "available_networks": ["VIETTEL", "MOBIFONE", "VINAPHONE", "VIETNAMOBILE"],
       "available": true
     },
     {
       "id": 3883,
-      "name": "Zalo 3",
+      "name": "Zalo 3 (Tiết Kiệm)",
       "receiver": "8500, 7539",
       "carrier": "Gửi đến: 8500, 7539",
-      "price": 33000,
-      "original_price": 25000,
+      "price": 25000,
+      "original_price": 35000,
       "description": "Gửi tin nhắn xác thực tới đầu số 8500, 7539 · Nhận mã OTP tự động",
       "timeoutMinutes": 10,
-      "available_networks": [
-        "VIETTEL",
-        "MOBIFONE",
-        "VINAPHONE",
-        "VIETNAMOBILE",
-        "GMOBILE"
-      ],
+      "available_networks": ["VIETTEL", "MOBIFONE", "VINAPHONE", "VIETNAMOBILE"],
       "available": true
     },
     {
       "id": 10,
-      "name": "Zalo 6020,8066",
+      "name": "Zalo 6020,8066 (Đổi SĐT / Quên MK)",
       "receiver": "6020, 8066",
       "carrier": "Gửi đến: 6020, 8066",
-      "price": 30000,
-      "original_price": 23000,
+      "price": 20000,
+      "original_price": 28000,
       "description": "Thay Số: ZALO DOI SDT gửi 6020 | Quên MK: Zalo gửi 8066 (6020 KHÔNG DÙNG ĐỂ TẠO MỚI)",
       "timeoutMinutes": 10,
-      "available_networks": [
-        "VIETTEL",
-        "MOBIFONE",
-        "VINAPHONE",
-        "VIETNAMOBILE",
-        "GMOBILE"
-      ],
+      "available_networks": ["VIETTEL", "MOBIFONE", "VINAPHONE", "VIETNAMOBILE"],
       "available": true
     }
   ],

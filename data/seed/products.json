@@ -1,5 +1,18 @@
 [
   {
+    "id": 24,
+    "name": "Acc Zalo Đã Xác Thực (Trắng Sạch)",
+    "category": "Acc Zalo",
+    "description": "Tài khoản Zalo trắng sạch đã đăng ký SIM thực Việt Nam, đăng nhập dùng ngay, bảo hành login lần đầu.",
+    "price": 25000,
+    "original_price": 40000,
+    "stock": -1,
+    "allow_note": 0,
+    "note_prompt": "",
+    "note_required": 0,
+    "image": "/zalo-icon.webp"
+  },
+  {
     "id": 23,
     "name": "Già Bái Thiến LGBT",
     "category": "ALBUM 18",
