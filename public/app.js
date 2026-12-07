@@ -26,10 +26,10 @@
 
   // Theme startup initialization (Default is Light / Nền trắng)
   try {
-    const savedTheme = localStorage.getItem('nkhoi_theme') || 'light';
+    const savedTheme = localStorage.getItem('nkhoi_theme') || 'dark';
     document.documentElement.setAttribute('data-theme', savedTheme);
     const metaEl = document.querySelector('meta[name="theme-color"]');
-    if (metaEl) metaEl.setAttribute('content', savedTheme === 'dark' ? '#070b14' : '#f8fafc');
+    if (metaEl) metaEl.setAttribute('content', savedTheme === 'dark' ? '#050814' : '#f8fafc');
   } catch (e) {}
 
   // Low-performance & battery-saver mode startup initialization

@@ -1,0 +1,294 @@
+/* ==========================================================================
+   NKHOI SHOP — DARK NEON TRƯỢT NGANG NHẤP NHÁY THEME (neon-theme.css)
+   ========================================================================== */
+
+@keyframes neonSlideX {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes neonMarqueeScroll {
+  0% { transform: translate3d(0, 0, 0); }
+  100% { transform: translate3d(-50%, 0, 0); }
+}
+
+@keyframes neonPulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 8px rgba(0, 245, 255, 0.45), 0 0 20px rgba(168, 85, 247, 0.25);
+  }
+  50% {
+    box-shadow: 0 0 16px rgba(0, 245, 255, 0.85), 0 0 34px rgba(255, 0, 229, 0.5);
+  }
+}
+
+@keyframes neonBlink {
+  0%, 18%, 22%, 25%, 53%, 57%, 100% {
+    opacity: 1;
+    text-shadow:
+      0 0 6px rgba(0, 245, 255, 0.9),
+      0 0 16px rgba(0, 245, 255, 0.6),
+      0 0 28px rgba(255, 0, 229, 0.45);
+  }
+  20%, 24%, 55% {
+    opacity: 0.78;
+    text-shadow:
+      0 0 3px rgba(0, 245, 255, 0.45),
+      0 0 8px rgba(168, 85, 247, 0.25);
+  }
+}
+
+@keyframes neonDotBlink {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(0, 255, 157, 0.85), 0 0 10px #00ff9d;
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(1.3);
+    box-shadow: 0 0 0 6px rgba(0, 255, 157, 0), 0 0 16px #00f5ff;
+  }
+}
+
+@keyframes neonBorderSweep {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(200%); }
+}
+
+/* --------------------------------------------------------------------------
+   1. DARK NEON PALETTE OVERRIDES
+   -------------------------------------------------------------------------- */
+[data-theme="dark"] {
+  --bg: #050814;
+  --bg-subtle: #0a1024;
+  --bg-pure: #03050d;
+  --panel: #0b1228;
+  --panel-card: #0d1633;
+  --panel-hover: #132048;
+  --panel-active: #1a2b5e;
+  --border: rgba(0, 245, 255, 0.16);
+  --border-solid: rgba(0, 245, 255, 0.28);
+  --border-focus: #00f5ff;
+  --border-bright: rgba(255, 0, 229, 0.45);
+  --text: #f0f9ff;
+  --text-muted: #94a3b8;
+  --text-dim: #64748b;
+  --glass-bg: rgba(5, 8, 20, 0.86);
+  --glass-border: rgba(0, 245, 255, 0.2);
+
+  --primary: #00f5ff;
+  --primary-hover: #00d4e0;
+  --primary-light: rgba(0, 245, 255, 0.12);
+  --primary-border: rgba(0, 245, 255, 0.38);
+  --primary-gradient: linear-gradient(90deg, #00f5ff, #a855f7, #ff00e5, #00f5ff);
+  --primary-glow: rgba(0, 245, 255, 0.35);
+
+  --cyan: #00f5ff;
+  --green: #00ff9d;
+  --green-bg: rgba(0, 255, 157, 0.12);
+  --green-border: rgba(0, 255, 157, 0.38);
+  --purple: #c084fc;
+  --amber: #fbbf24;
+}
+
+[data-theme="dark"] body {
+  background-color: #050814 !important;
+  background-image:
+    radial-gradient(circle at 12% 10%, rgba(0, 245, 255, 0.11), transparent 36%),
+    radial-gradient(circle at 88% 18%, rgba(255, 0, 229, 0.10), transparent 38%),
+    radial-gradient(circle at 50% 88%, rgba(168, 85, 247, 0.11), transparent 42%),
+    linear-gradient(rgba(0, 245, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 245, 255, 0.03) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 42px 42px, 42px 42px;
+  background-attachment: fixed;
+  color: #f0f9ff;
+}
+
+/* --------------------------------------------------------------------------
+   2. NEON HORIZONTAL MARQUEE BAR (TRƯỢT NGANG NHẤP NHÁY)
+   -------------------------------------------------------------------------- */
+.neon-marquee-bar {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: linear-gradient(90deg, #070b1e 0%, #12082a 50%, #070b1e 100%);
+  border-bottom: 1px solid rgba(0, 245, 255, 0.32);
+  box-shadow: 0 2px 18px rgba(0, 245, 255, 0.16);
+  padding: 8px 0;
+  z-index: 40;
+}
+
+.neon-marquee-track {
+  display: flex;
+  width: max-content;
+  gap: 36px;
+  animation: neonMarqueeScroll 26s linear infinite;
+  will-change: transform;
+}
+
+.neon-marquee-bar:hover .neon-marquee-track {
+  animation-play-state: paused;
+}
+
+.neon-marquee-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: #e2e8f0;
+}
+
+.neon-marquee-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 10.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #050814;
+  background: linear-gradient(90deg, #00f5ff, #00ff9d, #ff00e5, #00f5ff);
+  background-size: 250% 100%;
+  animation: neonSlideX 4s linear infinite, neonPulseGlow 2.2s ease-in-out infinite;
+}
+
+.neon-marquee-badge.pink {
+  color: #fff;
+  background: linear-gradient(90deg, #ff00e5, #a855f7, #00f5ff, #ff00e5);
+  background-size: 250% 100%;
+}
+
+.neon-marquee-highlight {
+  color: #00f5ff;
+  animation: neonBlink 3.2s infinite;
+}
+
+/* --------------------------------------------------------------------------
+   3. DARK NEON HEADINGS, BUTTONS & CARDS
+   -------------------------------------------------------------------------- */
+[data-theme="dark"] .topbar,
+[data-theme="dark"] header.topbar {
+  background: rgba(5, 8, 20, 0.88) !important;
+  border-bottom: 1px solid rgba(0, 245, 255, 0.24) !important;
+  box-shadow: 0 4px 24px rgba(0, 245, 255, 0.1) !important;
+  backdrop-filter: blur(16px);
+}
+
+[data-theme="dark"] .hero-title,
+[data-theme="dark"] h1,
+[data-theme="dark"] .chb-title {
+  animation: neonBlink 4.5s infinite;
+}
+
+[data-theme="dark"] .btn-primary {
+  background: linear-gradient(90deg, #00f5ff, #7c3aed, #ff00e5, #00f5ff) !important;
+  background-size: 250% 100% !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(0, 245, 255, 0.55) !important;
+  animation: neonSlideX 5s linear infinite, neonPulseGlow 2.6s ease-in-out infinite;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+}
+
+[data-theme="dark"] .btn-primary:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.12);
+}
+
+[data-theme="dark"] .catalog-category-bar {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  gap: 10px;
+  padding-bottom: 8px;
+  scrollbar-width: thin;
+  scrollbar-color: #00f5ff rgba(15, 23, 42, 0.5);
+}
+
+[data-theme="dark"] .catalog-cat-pill {
+  flex: 0 0 auto;
+  scroll-snap-align: start;
+  background: rgba(13, 22, 51, 0.9) !important;
+  border: 1px solid rgba(0, 245, 255, 0.24) !important;
+  color: #cbd5e1 !important;
+  transition: all 0.25s ease;
+}
+
+[data-theme="dark"] .catalog-cat-pill:hover,
+[data-theme="dark"] .catalog-cat-pill.active {
+  background: linear-gradient(90deg, rgba(0, 245, 255, 0.22), rgba(168, 85, 247, 0.26), rgba(255, 0, 229, 0.22)) !important;
+  background-size: 220% 100% !important;
+  border-color: #00f5ff !important;
+  color: #ffffff !important;
+  animation: neonSlideX 4s linear infinite, neonPulseGlow 2.4s ease-in-out infinite;
+}
+
+/* Product Cards — Neon Glow + Horizontal Light Sweep */
+[data-theme="dark"] .product-card,
+[data-theme="dark"] .market-trust-card {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(160deg, rgba(13, 22, 51, 0.94) 0%, rgba(9, 14, 34, 0.96) 100%) !important;
+  border: 1px solid rgba(0, 245, 255, 0.2) !important;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(0, 245, 255, 0.14) !important;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+[data-theme="dark"] .product-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 55%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #00f5ff, #ff00e5, transparent);
+  animation: neonBorderSweep 3.2s linear infinite;
+  pointer-events: none;
+  z-index: 2;
+}
+
+[data-theme="dark"] .product-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(0, 245, 255, 0.65) !important;
+  box-shadow:
+    0 12px 32px rgba(0, 0, 0, 0.6),
+    0 0 18px rgba(0, 245, 255, 0.28),
+    0 0 32px rgba(255, 0, 229, 0.18) !important;
+}
+
+/* Blinking In-Stock Dot */
+[data-theme="dark"] .stock-badge.in-stock {
+  background: rgba(0, 255, 157, 0.12) !important;
+  border: 1px solid rgba(0, 255, 157, 0.42) !important;
+  color: #00ff9d !important;
+  box-shadow: 0 0 10px rgba(0, 255, 157, 0.2);
+}
+
+[data-theme="dark"] .stock-badge.in-stock .badge-dot {
+  background: #00ff9d !important;
+  animation: neonDotBlink 1.4s ease-in-out infinite;
+}
+
+/* Horizontal Sliding Product Strip on Mobile/Tablet */
+@media (max-width: 900px) {
+  [data-theme="dark"] .home-featured-grid.products-grid {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    gap: 14px !important;
+    padding-bottom: 12px;
+  }
+
+  [data-theme="dark"] .home-featured-grid.products-grid > .product-card {
+    flex: 0 0 280px !important;
+    scroll-snap-align: start;
+  }
+}
