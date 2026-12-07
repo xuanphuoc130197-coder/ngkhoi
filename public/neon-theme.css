@@ -292,3 +292,64 @@
     scroll-snap-align: start;
   }
 }
+
+/* --------------------------------------------------------------------------
+   4. LOGO NHẤP NHÁY CHẠY QUA CHẠY LẠI TỰ ĐỘNG
+   -------------------------------------------------------------------------- */
+@keyframes neonLogoSwing {
+  0% {
+    transform: translateX(-6px);
+  }
+  50% {
+    transform: translateX(14px);
+  }
+  100% {
+    transform: translateX(-6px);
+  }
+}
+
+@keyframes neonLogoBlinkGlow {
+  0%, 100% {
+    opacity: 1;
+    filter:
+      drop-shadow(0 0 6px rgba(0, 245, 255, 0.95))
+      drop-shadow(0 0 16px rgba(255, 0, 229, 0.7));
+  }
+  20%, 24% {
+    opacity: 0.55;
+    filter:
+      drop-shadow(0 0 2px rgba(0, 245, 255, 0.4));
+  }
+  50% {
+    opacity: 1;
+    filter:
+      drop-shadow(0 0 10px rgba(0, 255, 157, 0.95))
+      drop-shadow(0 0 22px rgba(0, 245, 255, 0.85));
+  }
+  75% {
+    opacity: 0.72;
+    filter:
+      drop-shadow(0 0 12px rgba(255, 0, 229, 0.95))
+      drop-shadow(0 0 24px rgba(168, 85, 247, 0.8));
+  }
+}
+
+.topbar-brand-wrap .brand,
+.brand-logo-img {
+  will-change: transform, filter, opacity;
+}
+
+.topbar-brand-wrap .brand {
+  display: inline-flex;
+  align-items: center;
+  animation: neonLogoSwing 3.2s ease-in-out infinite !important;
+}
+
+.topbar-brand-wrap .brand .brand-logo-img,
+.brand-logo-img {
+  animation: neonLogoBlinkGlow 1.8s ease-in-out infinite !important;
+}
+
+.topbar-brand-wrap .brand:hover {
+  animation-play-state: paused !important;
+}
